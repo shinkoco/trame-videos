@@ -24,7 +24,12 @@ def recolor(im):
     return Image.fromarray(hsv.astype(np.uint8),"HSV").convert("RGB")
 _lg=Image.open(ROOT/"assets/logo_blanc.png").convert("RGBA"); LOGO=_lg.resize((230,int(_lg.height*230/_lg.width)),Image.LANCZOS)
 sys.path.insert(0,str(ROOT/"tools")); import end_screen
-ENDIMG=end_screen.make(ROOT/f"histoires/{SLUG}/images/{len(SC['scenes'])}.png",SC.get("accent","#EE491D")); ENDIMG.alpha_composite(LOGO,(80,150))
+def IMG(k):
+    for e in ("png","jpg","jpeg","PNG","JPG","JPEG","webp"):
+        p=ROOT/f"histoires/{SLUG}/images/{k}.{e}"
+        if p.exists(): return p
+    raise FileNotFoundError(f"image {k} manquante pour {SLUG}")
+ENDIMG=end_screen.make(IMG(len(SC['scenes'])),SC.get("accent","#EE491D")); ENDIMG.alpha_composite(LOGO,(80,150))
 FONT=str(ROOT/"assets/fonts/Montserrat.ttf")
 _fc={}
 def mont(sz,w=800):
@@ -115,7 +120,7 @@ for k,(_,_,sl) in enumerate(SCENES):
 imgs=[]
 Z0,Z1=1.06,1.26
 for k in range(N):
-    im=recolor(Image.open(ROOT/f"histoires/{SLUG}/images/{k+1}.png").convert("RGB"))
+    im=recolor(Image.open(IMG(k+1)).convert("RGB"))
     sc=max(W*1.3/im.width,H*1.3/im.height)
     imgs.append(im.resize((int(im.width*sc)+1,int(im.height*sc)+1),Image.LANCZOS))
 def scene_frame(k,u):

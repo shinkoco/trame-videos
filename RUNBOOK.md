@@ -6,7 +6,7 @@ Comptes Zernio (ne JAMAIS toucher aux autres) : TikTok `6b14370d9ce8f574021d1435
 
 ## Choisir l'histoire du jour
 1. `git pull`. Lire `histoires/ordre.txt` (un slug par ligne, ordre de publication).
-2. Pour chaque slug, dans l'ordre : `histoires/<slug>/script.json` avec `status` ≠ `publie` ET `histoires/<slug>/images/1.png … N.png` présents (N = nombre de scènes). Prendre les 1 (puis 2 plus tard) premières histoires prêtes. Aucune prête → « TRAME : pas d'images, rien à publier ».
+2. Pour chaque slug, dans l'ordre : `histoires/<slug>/script.json` avec `status` ≠ `publie` ET `histoires/<slug>/images/1 … N` présents (extension .png, .jpg, .jpeg ou .webp, mêmes numéros) (N = nombre de scènes). Prendre les 1 (puis 2 plus tard) premières histoires prêtes. Aucune prête → « TRAME : pas d'images, rien à publier ».
 
 ## Production
 1. Environnement (session neuve) : `uv venv /tmp/qw && uv pip install --python /tmp/qw/bin/python qwen-tts faster-whisper soundfile` (le modèle Qwen/Qwen3-TTS-12Hz-0.6B-Base se télécharge seul ; pytorch.org est bloqué mais PyPI marche).
