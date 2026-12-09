@@ -1,0 +1,118 @@
+{
+ "slug": "netflix-blockbuster",
+ "title": "Netflix a proposé de se vendre à Blockbuster pour 50 millions",
+ "accent": "#E50914",
+ "recolor_orange_to_red": true,
+ "scenes": [
+  {
+   "spoken": "Ils voulaient vendre Netflix pour cinquante millions de dollars. Le géant du secteur a dit non.",
+   "display": "Ils voulaient vendre Netflix pour 50 millions de dollars. Le géant du secteur a dit non.",
+   "stats": [
+    [
+     "50 M$",
+     "PRIX DEMANDÉ",
+     0.15,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "En deux mille, Netflix perd de l'argent. Ses deux fondateurs prennent un avion privé et débarquent à Dallas, chez Blockbuster.",
+   "display": "En 2000, Netflix perd de l'argent. Ses deux fondateurs prennent un avion privé et débarquent à Dallas, chez Blockbuster.",
+   "stats": [
+    [
+     "2000",
+     "NETFLIX PERD DE L'ARGENT",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Face à eux, John Antioco, le patron. Il écoute, puis refuse net.",
+   "display": "Face à eux, John Antioco, le patron. Il écoute, puis refuse net.",
+   "stats": []
+  },
+  {
+   "spoken": "À son pic, Blockbuster, c'est plus de neuf mille magasins aux États-Unis. Netflix, lui, envoie des DVD par la poste.",
+   "display": "À son pic, Blockbuster, c'est plus de 9 000 magasins aux États-Unis. Netflix, lui, envoie des DVD par la poste.",
+   "stats": [
+    [
+     "+9 000",
+     "MAGASINS AUX ÉTATS-UNIS",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Blockbuster vit en partie des pénalités de retard : environ huit cents millions de dollars par an. Changer de modèle, c'est couper la branche.",
+   "display": "Blockbuster vit en partie des pénalités de retard : environ 800 millions de dollars par an. Changer de modèle, c'est couper la branche.",
+   "stats": [
+    [
+     "≈ 800 M$",
+     "DE PÉNALITÉS PAR AN",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "En deux mille cinq, il supprime enfin ces frais. L'opération tourne au fiasco.",
+   "display": "En 2005, il supprime enfin ces frais. L'opération tourne au fiasco.",
+   "stats": [
+    [
+     "2005",
+     "FIN DES PÉNALITÉS",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Deux mille dix : Blockbuster fait faillite. Netflix, lui, passe au streaming.",
+   "display": "2010 : Blockbuster fait faillite. Netflix, lui, passe au streaming.",
+   "stats": [
+    [
+     "2010",
+     "FAILLITE",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "En deux mille dix-neuf, il ne restait qu'un seul magasin Blockbuster, dans l'Oregon. Netflix compte plus de deux cents millions d'abonnés. Le prix de ce refus ? Un concurrent devenu géant.",
+   "display": "En 2019, il ne restait qu'un seul magasin Blockbuster, dans l'Oregon. Netflix compte plus de 200 millions d'abonnés. Le prix de ce refus ? Un concurrent devenu géant.",
+   "stats": [
+    [
+     "1",
+     "DERNIER MAGASIN · 2019",
+     0.05,
+     0.5
+    ],
+    [
+     "+200 M",
+     "ABONNÉS NETFLIX",
+     0.52,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.marketplace.org/story/2020/09/08/ceo-reed-hastings-on-how-netflix-beat-blockbuster",
+  "https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/",
+  "https://sports.yahoo.com/blockbuster-ceo-struggled-not-laugh-191553438.html"
+ ],
+ "caption": "Netflix a proposé de se vendre à Blockbuster pour 50 millions. La réponse a coûté un empire.",
+ "hashtags": [
+  "#trame",
+  "#netflix",
+  "#blockbuster",
+  "#business",
+  "#histoire"
+ ],
+ "yt_title": "Netflix voulait se vendre à Blockbuster pour 50 millions",
+ "status": "publie-test"
+}

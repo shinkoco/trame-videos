@@ -1,0 +1,117 @@
+{
+ "slug": "new-coke",
+ "title": "New Coke : 79 jours pour comprendre qu'on ne change pas ça",
+ "accent": "#E4002B",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "En mille neuf cent quatre-vingt-cinq, Coca-Cola prend un risque énorme : changer sa recette pour la première fois depuis quatre-vingt-dix-neuf ans.",
+   "display": "En 1985, Coca-Cola change sa recette pour la première fois en 99 ans.",
+   "stats": [
+    [
+     "99 ans",
+     "SANS CHANGER DE RECETTE",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "La marque perd du terrain face à Pepsi, qui multiplie les tests de goût à l'aveugle. Dans ces tests, beaucoup de gens préfèrent Pepsi.",
+   "display": "La marque perd du terrain face à Pepsi et à ses tests de goût à l'aveugle.",
+   "stats": []
+  },
+  {
+   "spoken": "Coca-Cola teste donc sa nouvelle recette auprès de près de deux cent mille personnes. Résultat : elle l'emporte sur l'ancienne.",
+   "display": "Coca-Cola teste sa nouvelle recette auprès de près de 200 000 personnes. Elle l'emporte.",
+   "stats": [
+    [
+     "≈ 200 000",
+     "TESTS DE GOÛT",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Le vingt-trois avril, New Coke arrive en magasin. Et c'est la panique.",
+   "display": "Le 23 avril, New Coke arrive en magasin. Et c'est la panique.",
+   "stats": [
+    [
+     "23 avril",
+     "1985",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Jusqu'à huit mille appels par jour. Quarante mille lettres de protestation. L'une d'elles s'adresse même au grand patron : « Chief Dodo ».",
+   "display": "Jusqu'à 8 000 appels par jour. 40 000 lettres de protestation.",
+   "stats": [
+    [
+     "8 000",
+     "APPELS PAR JOUR",
+     0.1,
+     0.5
+    ],
+    [
+     "40 000",
+     "LETTRES",
+     0.52,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Des gens se mettent à stocker l'ancien Coca. Un homme au Texas en achète pour mille dollars d'un coup.",
+   "display": "Des gens stockent l'ancien Coca. Un homme au Texas en achète pour 1 000 dollars d'un coup.",
+   "stats": []
+  },
+  {
+   "spoken": "Les tests mesuraient le goût. Pas l'attachement des gens à leur boisson. Ça, aucune dégustation à l'aveugle ne pouvait le mesurer.",
+   "display": "Les tests mesuraient le goût. Pas l'attachement des gens à leur boisson.",
+   "stats": []
+  },
+  {
+   "spoken": "Le onze juillet, soixante-dix-neuf jours plus tard, l'ancienne recette revient sous le nom de Coca-Cola Classic. Le flop a surtout prouvé ce que valait la marque.",
+   "display": "Le 11 juillet, 79 jours plus tard, l'ancienne recette revient : Coca-Cola Classic.",
+   "stats": [
+    [
+     "79 jours",
+     "AVANT LE RETOUR",
+     0.1,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever",
+  "https://www.history.com/this-day-in-history/April-23/new-coke-debuts-one-of-the-biggest-product-flops-in-history",
+  "https://www.ajc.com/news/business/coca-cola-made-its-biggest-flub-40-years-ago-new-coke/LVY627A4YFBWNK3O5LZK3JGRBE"
+ ],
+ "caption": "Coca-Cola a changé sa recette. 79 jours plus tard, elle faisait marche arrière.",
+ "hashtags": [
+  "#trame",
+  "#cocacola",
+  "#marketing",
+  "#business",
+  "#histoire"
+ ],
+ "yt_title": "New Coke : le pire flop de Coca-Cola en 79 jours",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "rouge Coca #E4002B",
+  "prompts": [
+   "Une grande bouteille de cola rouge et crème en forme d'icône, au centre d'un laboratoire",
+   "Deux verres face à face sur une table, un duel de colas, un public qui observe",
+   "Une foule de gens en train de goûter dans de petits gobelets, grand tableau de résultats",
+   "Une canette rouge avec un grand « NEW » qui arrive sur une étagère de supermarché",
+   "Un mur de téléphones à cadran qui sonnent, des enveloppes qui débordent d'un bureau",
+   "Un caddie rempli de packs d'anciennes bouteilles, un homme qui les serre dans ses bras",
+   "Un cœur rouge au milieu d'un verre de cola, symbole d'attachement",
+   "Un calendrier avec un grand 79 barré, une canette « Classic » qui revient en triomphe"
+  ]
+ }
+}

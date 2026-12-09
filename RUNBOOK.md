@@ -1,0 +1,28 @@
+# TRAME : runbook de la tâche quotidienne
+
+Chaîne : Trame (histoires vraies, ≥ 60 s, voix clonée de Mathieu, images Midjourney de Mathieu). Réponse finale = UNE ligne « TRAME : OK ». En cas de blocage seulement : 2-3 phrases en français (quoi + ce que Mathieu doit faire).
+Comptes Zernio (ne JAMAIS toucher aux autres) : TikTok `6b14370d9ce8f574021d1435` (@tamkoplay → @trame_fr), YouTube `6b1437210b7554c960f39a5d` (rushdocs → Trame).
+**Garde-fou : ne rien publier avant le lundi 14/12/2026** (profils pas encore renommés). Avant, produire et préparer seulement (voix + vidéo), sans programmer.
+
+## Choisir l'histoire du jour
+1. `git pull`. Lire `histoires/ordre.txt` (un slug par ligne, ordre de publication).
+2. Pour chaque slug, dans l'ordre : `histoires/<slug>/script.json` avec `status` ≠ `publie` ET `histoires/<slug>/images/1.png … N.png` présents (N = nombre de scènes). Prendre les 1 (puis 2 plus tard) premières histoires prêtes. Aucune prête → « TRAME : pas d'images, rien à publier ».
+
+## Production
+1. Environnement (session neuve) : `uv venv /tmp/qw && uv pip install --python /tmp/qw/bin/python qwen-tts faster-whisper soundfile` (le modèle Qwen/Qwen3-TTS-12Hz-0.6B-Base se télécharge seul ; pytorch.org est bloqué mais PyPI marche).
+2. Voix : `/tmp/qw/bin/python tools/gen_voice.py <slug>` (≈ 12-15 min sur 2 CPU). Génère `build/<slug>/narration.wav`, `timing.json`, `words.json`.
+3. Vidéo : `/tmp/qw/bin/python tools/build_video.py <slug>` (≈ 4 min) → `build/<slug>/video.mp4`.
+4. Contrôle : `ffprobe` durée **entre 61 et 90 s** (sinon : ne pas publier, allonger le script), une planche de 6 images regardée (logo en haut à gauche, sous-titres complets, écran de fin).
+5. Hébergement : branche orpheline `publish` (voir REPLIK RUNBOOK) avec `AAAA-MM-JJ/<slug>.mp4`, URL `https://raw.githubusercontent.com/shinkoco/trame-videos/publish/AAAA-MM-JJ/<slug>.mp4` (attendre 200).
+
+## Publication (tout en automatique, jamais de brouillon)
+- TikTok : 1 post programmé à **18:00** Europe/Paris (`call_tool posts_create_post`, scheduled_for + timezone ; `tiktok_settings` : draft false, privacyLevel PUBLIC_TO_EVERYONE, allowComment/Duet/Stitch true, contentPreviewConfirmed true, expressConsentGiven true). Légende = `caption` + hashtags du script.json. Jamais #fyp #pourtoi #viral.
+- YouTube (Zernio) : 1 Short à **18:10**, titre = `yt_title` (≤ 95 car.), description = caption + « Trame : des histoires bien réelles. Abonne-toi. » + hashtags, catégorie Éducation (27), public, non destiné aux enfants. En cas d'erreur de paramètres, `search_tools` « create post » pour les noms exacts.
+- Avant d'envoyer : lister les posts du compte, jamais deux posts sur le même créneau. Vérifier le statut « scheduled ».
+- Après : `status: "publie"` dans le script.json, ajouter la ligne dans `published.json` (date, slug, ids des posts), commit + push.
+
+## Règles éditoriales (non négociables)
+- Véracité : chaque fait vient d'une source citée dans `sources`. Aucun chiffre inventé.
+- Narration : événement déclencheur, enjeu, retournement, conclusion.
+- Originalité : pas d'anecdote déjà racontée partout sans angle neuf.
+- La production automatique ne valide JAMAIS les faits à la place de la recherche : tout nouveau script est écrit avec des sources vérifiées.
