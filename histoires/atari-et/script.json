@@ -1,112 +1,112 @@
 {
-  "slug": "atari-et",
-  "title": "Atari a enterré ses jeux E.T. dans le désert",
-  "accent": "#EE491D",
-  "recolor_orange_to_red": false,
-  "scenes": [
-    {
-      "spoken": "En mille neuf cent quatre-vingt-deux, le film E.T. cartonne. Atari, le roi des consoles, veut en faire un jeu pour Noël.",
-      "display": "En 1982, le film E.T. cartonne. Atari veut en faire un jeu pour Noël.",
-      "stats": [
-        [
-          "1982",
-          "E.T. ENVAHIT LES CINÉMAS",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "Atari paie, selon les estimations, plus de vingt millions de dollars pour les droits.",
-      "display": "Atari paie, selon les estimations, plus de 20 millions de dollars pour les droits.",
-      "stats": [
-        [
-          "> 20 M$",
-          "LES DROITS DU FILM",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "Le problème : les négociations s'éternisent et ne se terminent que fin juillet. Il ne reste que cinq semaines pour créer le jeu.",
-      "display": "Le problème : les négociations ne se terminent que fin juillet. Il ne reste que 5 semaines pour créer le jeu.",
-      "stats": [
-        [
-          "5 semaines",
-          "POUR TOUT CRÉER",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "Un seul programmeur, Howard Scott Warshaw, s'y colle ! D'habitude, un jeu demande plusieurs mois.",
-      "display": "Un seul programmeur, Howard Scott Warshaw, s'y colle. D'habitude, un jeu demande plusieurs mois.",
-      "stats": []
-    },
-    {
-      "spoken": "Le jeu sort, et les critiques sont terribles ! On passe son temps à tomber dans des trous.",
-      "display": "Le jeu sort, et les critiques sont terribles. On passe son temps à tomber dans des trous.",
-      "stats": []
-    },
-    {
-      "spoken": "Atari avait fabriqué environ cinq millions de cartouches. Il en vend à peine un million et demi.",
-      "display": "Atari avait fabriqué environ 5 millions de cartouches. Il en vend à peine 1,5 million.",
-      "stats": [
-        [
-          "5 M → 1,5 M",
-          "FABRIQUÉES → VENDUES",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "En mille neuf cent quatre-vingt-trois, des camions emmènent des cartouches invendues dans une décharge d'Alamogordo, au Nouveau-Mexique. Selon un ancien responsable, sept cent vingt-huit mille cartouches, de plusieurs jeux.",
-      "display": "En 1983, des camions emmènent des cartouches invendues dans une décharge du Nouveau-Mexique : 728 000, de plusieurs jeux.",
-      "stats": []
-    },
-    {
-      "spoken": "En deux mille quatorze, une équipe fouille la décharge et retrouve bien des cartouches. La légende du jeu vidéo était vraie ! Mais seulement une sur dix était un E.T.",
-      "display": "En 2014, une équipe fouille la décharge et retrouve bien des cartouches. La légende était vraie. Mais seulement 1 sur 10 était un E.T.",
-      "stats": [
-        [
-          "2014",
-          "LES CARTOUCHES RETROUVÉES",
-          0.1,
-          1.0
-        ]
-      ]
-    }
-  ],
-  "sources": [
-    "https://Www.wikipedia.org/wiki/Atari_video_game_burial",
-    "https://www.thehenryford.org/explore/blog/atari-tomb/",
-    "https://www.cbsnews.com/amp/news/diggers-find-ataris-et-games-in-landfill",
-    "https://www.cinemablend.com/movies/story-atari-et-video-games-landfill"
-  ],
-  "caption": "Atari a enterré ses jeux E.T. dans le désert. Et en 2014, on les a retrouvés.",
-  "hashtags": [
-    "#trame",
-    "#atari",
-    "#jeuxvideo",
-    "#business",
-    "#histoire"
-  ],
-  "yt_title": "Atari a enterré ses jeux E.T. dans le désert",
-  "status": "images-a-faire",
-  "midjourney": {
-    "theme": "orange #EE491D",
-    "prompts": [
-      "Un cinéma rétro, une affiche de film avec une silhouette d'extraterrestre en vélo devant la lune, foule enthousiaste",
-      "Une grosse liasse de billets posée sur un contrat, une console de jeu des années 80 en arrière-plan",
-      "Un énorme calendrier de cinq semaines, un jeune programmeur penché sur un écran de la fin des années 70",
-      "Un programmeur seul devant un ordinateur rétro, des tasses de café, un tableau noir plein de formules",
-      "Un écran de jeu rétro avec un personnage coincé dans un trou, manette dans une main",
-      "Des piles de cartouches invendues dans un grand magasin vide, des clients qui passent sans les regarder",
-      "Des camions qui déversent des cartouches dans une fosse en plein désert, ciel orangé",
-      "Des archéologues en chapeau qui déterrent une cartouche, foule autour de la fosse"
+ "slug": "atari-et",
+ "title": "Atari a enterré ses jeux E.T. dans le désert",
+ "accent": "#EE491D",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "En mille neuf cent quatre-vingt-deux, le film E.T. cartonne. Atari, le roi des consoles, veut en faire un jeu pour Noël.",
+   "display": "En 1982, le film E.T. cartonne. Atari veut en faire un jeu pour Noël.",
+   "stats": [
+    [
+     "1982",
+     "E.T. ENVAHIT LES CINÉMAS",
+     0.1,
+     1.0
     ]
+   ]
+  },
+  {
+   "spoken": "Atari paie, selon les estimations, plus de vingt millions de dollars pour les droits.",
+   "display": "Atari paie, selon les estimations, plus de 20 millions de dollars pour les droits.",
+   "stats": [
+    [
+     "> 20 M$",
+     "LES DROITS DU FILM",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Le problème : les négociations s'éternisent et ne se terminent que fin juillet. Il ne reste que cinq semaines pour créer le jeu.",
+   "display": "Le problème : les négociations ne se terminent que fin juillet. Il ne reste que 5 semaines pour créer le jeu.",
+   "stats": [
+    [
+     "5 semaines",
+     "POUR TOUT CRÉER",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Un seul programmeur, Howard Scott Warshaw, s'y colle ! D'habitude, un jeu demande plusieurs mois.",
+   "display": "Un seul programmeur, Howard Scott Warshaw, s'y colle. D'habitude, un jeu demande plusieurs mois.",
+   "stats": []
+  },
+  {
+   "spoken": "Le jeu sort, et les critiques sont terribles ! On passe son temps à tomber dans des trous.",
+   "display": "Le jeu sort, et les critiques sont terribles. On passe son temps à tomber dans des trous.",
+   "stats": []
+  },
+  {
+   "spoken": "Atari avait fabriqué environ cinq millions de cartouches. Il en vend à peine un million et demi.",
+   "display": "Atari avait fabriqué environ 5 millions de cartouches. Il en vend à peine 1,5 million.",
+   "stats": [
+    [
+     "5 M → 1,5 M",
+     "FABRIQUÉES → VENDUES",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "En mille neuf cent quatre-vingt-trois, des camions emmènent des cartouches invendues dans une décharge d'Alamogordo, au Nouveau-Mexique. Selon un ancien responsable, sept cent vingt-huit mille cartouches, de plusieurs jeux.",
+   "display": "En 1983, des camions emmènent des cartouches invendues dans une décharge du Nouveau-Mexique : 728 000, de plusieurs jeux.",
+   "stats": []
+  },
+  {
+   "spoken": "En deux mille quatorze, une équipe fouille la décharge et retrouve bien des cartouches. La légende du jeu vidéo était vraie ! Mais seulement une sur dix était un E.T.",
+   "display": "En 2014, une équipe fouille la décharge et retrouve bien des cartouches. La légende était vraie. Mais seulement 1 sur 10 était un E.T.",
+   "stats": [
+    [
+     "2014",
+     "LES CARTOUCHES RETROUVÉES",
+     0.1,
+     1.0
+    ]
+   ]
   }
+ ],
+ "sources": [
+  "https://Www.wikipedia.org/wiki/Atari_video_game_burial",
+  "https://www.thehenryford.org/explore/blog/atari-tomb/",
+  "https://www.cbsnews.com/amp/news/diggers-find-ataris-et-games-in-landfill",
+  "https://www.cinemablend.com/movies/story-atari-et-video-games-landfill"
+ ],
+ "caption": "Atari a enterré ses jeux E.T. dans le désert. Et en 2014, on les a retrouvés.",
+ "hashtags": [
+  "#trame",
+  "#atari",
+  "#jeuxvideo",
+  "#business",
+  "#histoire"
+ ],
+ "yt_title": "Atari a enterré ses jeux E.T. dans le désert",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "orange #EE491D",
+  "prompts": [
+   "A glowing alien reaching toward a retro video game console, a Christmas tree behind",
+   "A huge bag of coins handed over to a film studio, contracts being signed",
+   "A calendar with five weeks circled, a ticking clock, a stressed office",
+   "A lone programmer at a computer surrounded by empty coffee cups, night outside the window",
+   "A character falling into a deep pit on a screen, a frowning player holding the controller",
+   "A mountain of game cartridges in a warehouse, a tiny stack of sold ones",
+   "Trucks dumping cartridges into a desert landfill, a bulldozer covering them with sand",
+   "Explorers digging in the desert at sunrise, a cartridge held up in the sand"
+  ]
+ }
 }

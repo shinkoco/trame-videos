@@ -1,104 +1,104 @@
 {
-  "slug": "nokia-iphone",
-  "title": "Nokia dominait le monde du mobile. Six ans plus tard, il vendait",
-  "accent": "#00A6E5",
-  "recolor_orange_to_red": false,
-  "scenes": [
-    {
-      "spoken": "En deux mille sept, Nokia domine le marché des téléphones intelligents, avec près de la moitié des ventes dans le monde.",
-      "display": "En 2007, Nokia domine le marché des smartphones, avec près de la moitié des ventes.",
-      "stats": [
-        [
-          "≈ 50 %",
-          "DU MARCHÉ · 2007",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "Cette année-là, Apple lance l'iPhone. Nokia, lui, reste fidèle à son propre système, Symbian.",
-      "display": "Cette année-là, Apple lance l'iPhone. Nokia reste fidèle à son système, Symbian.",
-      "stats": []
-    },
-    {
-      "spoken": "En deux mille huit, il rachète même tout le capital de Symbian, au lieu de changer de cap.",
-      "display": "En 2008, il rachète même tout le capital de Symbian, au lieu de changer de cap.",
-      "stats": [
-        [
-          "2008",
-          "RACHAT DE SYMBIAN",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "Pendant ce temps, sa part de marché s'effondre. Elle passe de quarante-neuf pour cent à vingt-cinq pour cent en juin deux mille onze !",
-      "display": "Sa part de marché s'effondre : de 49 % à 25 % en juin 2011.",
-      "stats": [
-        [
-          "49 % → 25 %",
-          "PART DE MARCHÉ",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "En deux mille dix, Stephen Elop, un ancien de Microsoft, prend la tête de l'entreprise.",
-      "display": "En 2010, Stephen Elop, un ancien de Microsoft, prend la tête de l'entreprise.",
-      "stats": []
-    },
-    {
-      "spoken": "En février deux mille onze, il écrit un mémo célèbre. Il compare Nokia à un homme debout sur une plateforme pétrolière en flammes.",
-      "display": "Février 2011 : un mémo célèbre compare Nokia à un homme sur une plateforme pétrolière en flammes.",
-      "stats": []
-    },
-    {
-      "spoken": "Sa décision : adopter Windows Phone, le système de Microsoft, plutôt qu'Android. Le pari ne suffira pas à sauver Nokia.",
-      "display": "Sa décision : adopter Windows Phone, le système de Microsoft, plutôt qu'Android.",
-      "stats": []
-    },
-    {
-      "spoken": "En septembre deux mille treize, Nokia vend sa branche téléphones à Microsoft pour sept milliards deux cents millions de dollars. Le roi du mobile a perdu son trône en six ans !",
-      "display": "En septembre 2013, Nokia vend sa branche téléphones à Microsoft pour 7,2 milliards de dollars.",
-      "stats": [
-        [
-          "7,2 Md$",
-          "PRIX DE VENTE · 2013",
-          0.1,
-          1.0
-        ]
-      ]
-    }
-  ],
-  "sources": [
-    "https://www.businessinsider.in/By-the-time-Microsoft-bought-Nokia-it-was-way-too-late/articleshow/47994249.cms",
-    "https://www.theregister.com/2024/05/05/microsoft_nokia_anniversary/",
-    "https://businessday.ng/?p=69015"
-  ],
-  "caption": "Nokia était le roi du mobile. Six ans après l'iPhone, il vendait sa branche téléphones.",
-  "hashtags": [
-    "#trame",
-    "#nokia",
-    "#iphone",
-    "#business",
-    "#histoire"
-  ],
-  "yt_title": "Nokia dominait le mobile… puis l'iPhone est arrivé",
-  "status": "images-a-faire",
-  "midjourney": {
-    "theme": "cyan Nokia #00A6E5",
-    "prompts": [
-      "Un paysage de téléphones à clavier posés comme des immeubles, un grand téléphone bleu au centre",
-      "Un petit rectangle noir tout lisse qui brille, seul sur un piédestal, des gens regardent",
-      "Un engrenage géant bleu avec un logo de téléphone, une main qui serre un contrat",
-      "Un graphique en pente descendante en forme de falaise, un petit bonhomme au bord",
-      "Un homme en costume qui arrive devant un grand immeuble, valise à la main",
-      "Un homme debout sur une plateforme pétrolière en flammes au milieu de l'océan",
-      "Deux portes : une verte (robot), une aux fenêtres colorées ; l'homme choisit la seconde",
-      "Une poignée de main entre deux silhouettes devant un chèque géant, un téléphone bleu en arrière-plan qui s'éteint"
+ "slug": "nokia-iphone",
+ "title": "Nokia dominait le monde du mobile. Six ans plus tard, il vendait",
+ "accent": "#00A6E5",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "En deux mille sept, Nokia domine le marché des téléphones intelligents, avec près de la moitié des ventes dans le monde.",
+   "display": "En 2007, Nokia domine le marché des smartphones, avec près de la moitié des ventes.",
+   "stats": [
+    [
+     "≈ 50 %",
+     "DU MARCHÉ · 2007",
+     0.1,
+     1.0
     ]
+   ]
+  },
+  {
+   "spoken": "Cette année-là, Apple lance l'iPhone. Nokia, lui, reste fidèle à son propre système, Symbian.",
+   "display": "Cette année-là, Apple lance l'iPhone. Nokia reste fidèle à son système, Symbian.",
+   "stats": []
+  },
+  {
+   "spoken": "En deux mille huit, il rachète même tout le capital de Symbian, au lieu de changer de cap.",
+   "display": "En 2008, il rachète même tout le capital de Symbian, au lieu de changer de cap.",
+   "stats": [
+    [
+     "2008",
+     "RACHAT DE SYMBIAN",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Pendant ce temps, sa part de marché s'effondre. Elle passe de quarante-neuf pour cent à vingt-cinq pour cent en juin deux mille onze !",
+   "display": "Sa part de marché s'effondre : de 49 % à 25 % en juin 2011.",
+   "stats": [
+    [
+     "49 % → 25 %",
+     "PART DE MARCHÉ",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "En deux mille dix, Stephen Elop, un ancien de Microsoft, prend la tête de l'entreprise.",
+   "display": "En 2010, Stephen Elop, un ancien de Microsoft, prend la tête de l'entreprise.",
+   "stats": []
+  },
+  {
+   "spoken": "En février deux mille onze, il écrit un mémo célèbre. Il compare Nokia à un homme debout sur une plateforme pétrolière en flammes.",
+   "display": "Février 2011 : un mémo célèbre compare Nokia à un homme sur une plateforme pétrolière en flammes.",
+   "stats": []
+  },
+  {
+   "spoken": "Sa décision : adopter Windows Phone, le système de Microsoft, plutôt qu'Android. Le pari ne suffira pas à sauver Nokia.",
+   "display": "Sa décision : adopter Windows Phone, le système de Microsoft, plutôt qu'Android.",
+   "stats": []
+  },
+  {
+   "spoken": "En septembre deux mille treize, Nokia vend sa branche téléphones à Microsoft pour sept milliards deux cents millions de dollars. Le roi du mobile a perdu son trône en six ans !",
+   "display": "En septembre 2013, Nokia vend sa branche téléphones à Microsoft pour 7,2 milliards de dollars.",
+   "stats": [
+    [
+     "7,2 Md$",
+     "PRIX DE VENTE · 2013",
+     0.1,
+     1.0
+    ]
+   ]
   }
+ ],
+ "sources": [
+  "https://www.businessinsider.in/By-the-time-Microsoft-bought-Nokia-it-was-way-too-late/articleshow/47994249.cms",
+  "https://www.theregister.com/2024/05/05/microsoft_nokia_anniversary/",
+  "https://businessday.ng/?p=69015"
+ ],
+ "caption": "Nokia était le roi du mobile. Six ans après l'iPhone, il vendait sa branche téléphones.",
+ "hashtags": [
+  "#trame",
+  "#nokia",
+  "#iphone",
+  "#business",
+  "#histoire"
+ ],
+ "yt_title": "Nokia dominait le mobile… puis l'iPhone est arrivé",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "sky blue #00A6E5",
+  "prompts": [
+   "A giant phone on a hill, half the world map filled with small phones behind it",
+   "A sleek touchscreen phone entering a stage, an older keypad phone staring back",
+   "A man buying a small old operating system, handing over a big bag of cash",
+   "A pie chart shrinking fast, a falling arrow, a phone cracking",
+   "A new boss in a suit entering a big Finnish company building, folding his arms",
+   "A man standing on a burning oil platform, a helicopter in the distance, sea all around",
+   "Two logos on a signpost at a crossroads, a man choosing one path",
+   "A big handshake over a pile of banknotes, a phone factory being transferred"
+  ]
+ }
 }

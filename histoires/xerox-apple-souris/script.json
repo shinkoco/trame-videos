@@ -1,105 +1,105 @@
 {
-  "slug": "xerox-apple-souris",
-  "title": "Xerox a inventé l'ordinateur moderne. Apple l'a rendu célèbre",
-  "accent": "#D12027",
-  "recolor_orange_to_red": false,
-  "scenes": [
-    {
-      "spoken": "En mille neuf cent soixante-dix, Xerox crée un centre de recherche en Californie, à Palo Alto, pour inventer le bureau du futur.",
-      "display": "En 1970, Xerox crée un centre de recherche à Palo Alto, en Californie.",
-      "stats": [
-        [
-          "1970",
-          "CENTRE DE RECHERCHE",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "En mille neuf cent soixante-treize, ses chercheurs présentent l'Alto : un ordinateur avec une souris, des fenêtres et un écran graphique.",
-      "display": "En 1973, ses chercheurs présentent l'Alto : une souris, des fenêtres, un écran graphique.",
-      "stats": [
-        [
-          "1973",
-          "L'ALTO",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "Mais l'Alto reste un projet de laboratoire, jamais vendu au grand public : environ deux mille exemplaires, à trente-deux mille dollars pièce.",
-      "display": "Mais l'Alto reste un projet de laboratoire : environ 2 000 exemplaires, à 32 000 dollars pièce.",
-      "stats": [
-        [
-          "32 000 $",
-          "PRIX D'UN ALTO",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "Fin mille neuf cent soixante-dix-neuf, Xerox investit un million de dollars dans une petite entreprise… Apple.",
-      "display": "Fin 1979, Xerox investit 1 million de dollars dans une petite entreprise : Apple.",
-      "stats": [
-        [
-          "1 M$",
-          "INVESTI DANS APPLE",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "En échange, Apple peut acheter des actions avant son entrée en Bourse. Et Steve Jobs est invité à visiter le laboratoire.",
-      "display": "En échange, Apple peut acheter des actions avant son entrée en Bourse. Et Steve Jobs est invité à visiter le laboratoire.",
-      "stats": []
-    },
-    {
-      "spoken": "En décembre, Jobs et ses ingénieurs assistent à la démonstration. Ils découvrent l'écran graphique et la souris.",
-      "display": "En décembre, Jobs et ses ingénieurs découvrent l'écran graphique et la souris.",
-      "stats": []
-    },
-    {
-      "spoken": "Apple développe alors ses propres machines, le Lisa puis le Macintosh, avec une interface inspirée de ce qu'ils ont vu.",
-      "display": "Apple développe le Lisa puis le Macintosh, avec une interface inspirée de ce qu'ils ont vu.",
-      "stats": []
-    },
-    {
-      "spoken": "Xerox avait inventé l'ordinateur moderne. Mais c'est Apple qui l'a mis dans toutes les mains ! Dans l'innovation, avoir l'idée ne suffit pas.",
-      "display": "Xerox avait inventé l'ordinateur moderne. Apple l'a mis dans toutes les mains.",
-      "stats": []
-    }
-  ],
-  "sources": [
-    "https://www.raskincenter.org/mac/xerox-parc/",
-    "https://www.livingcomputers.org/Blog/What-Really-Happened-Steve-Jobs-@-Xerox-PARC-79.aspx",
-    "https://www.computerhistory.org/revolution/story/348",
-    "https://en.wikipedia.org/wiki/Xerox_Alto"
-  ],
-  "caption": "Xerox a inventé la souris et l'interface graphique. C'est Apple qui en a fait fortune.",
-  "hashtags": [
-    "#trame",
-    "#apple",
-    "#xerox",
-    "#business",
-    "#histoire"
-  ],
-  "yt_title": "Xerox a inventé l'ordinateur moderne… Apple en a profité",
-  "status": "images-a-faire",
-  "midjourney": {
-    "theme": "rouge Xerox #D12027",
-    "prompts": [
-      "Un grand laboratoire de recherche avec de grandes fenêtres, des chercheurs en blouse, des plans au mur",
-      "Un ordinateur massif des années 70 avec un petit écran et une souris à fil, très stylisé",
-      "Une longue file de grosses machines identiques dans un entrepôt, une étiquette de prix géante",
-      "Une main qui glisse un chèque d'un million de dollars à un jeune homme dans un garage",
-      "Un contrat sur une table, des actions qui s'envolent comme des oiseaux, un jeune barbu en pull noir",
-      "Un groupe d'ingénieurs penchés devant un écran lumineux, yeux écarquillés, une souris au centre",
-      "Un petit ordinateur beige tout carré posé sur un bureau, tout neuf, entouré de lumière",
-      "Un grand ciel : une main de Xerox qui laisse tomber un objet, une main d'Apple qui l'attrape"
+ "slug": "xerox-apple-souris",
+ "title": "Xerox a inventé l'ordinateur moderne. Apple l'a rendu célèbre",
+ "accent": "#D12027",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "En mille neuf cent soixante-dix, Xerox crée un centre de recherche en Californie, à Palo Alto, pour inventer le bureau du futur.",
+   "display": "En 1970, Xerox crée un centre de recherche à Palo Alto, en Californie.",
+   "stats": [
+    [
+     "1970",
+     "CENTRE DE RECHERCHE",
+     0.1,
+     1.0
     ]
+   ]
+  },
+  {
+   "spoken": "En mille neuf cent soixante-treize, ses chercheurs présentent l'Alto : un ordinateur avec une souris, des fenêtres et un écran graphique.",
+   "display": "En 1973, ses chercheurs présentent l'Alto : une souris, des fenêtres, un écran graphique.",
+   "stats": [
+    [
+     "1973",
+     "L'ALTO",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Mais l'Alto reste un projet de laboratoire, jamais vendu au grand public : environ deux mille exemplaires, à trente-deux mille dollars pièce.",
+   "display": "Mais l'Alto reste un projet de laboratoire : environ 2 000 exemplaires, à 32 000 dollars pièce.",
+   "stats": [
+    [
+     "32 000 $",
+     "PRIX D'UN ALTO",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Fin mille neuf cent soixante-dix-neuf, Xerox investit un million de dollars dans une petite entreprise… Apple.",
+   "display": "Fin 1979, Xerox investit 1 million de dollars dans une petite entreprise : Apple.",
+   "stats": [
+    [
+     "1 M$",
+     "INVESTI DANS APPLE",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "En échange, Apple peut acheter des actions avant son entrée en Bourse. Et Steve Jobs est invité à visiter le laboratoire.",
+   "display": "En échange, Apple peut acheter des actions avant son entrée en Bourse. Et Steve Jobs est invité à visiter le laboratoire.",
+   "stats": []
+  },
+  {
+   "spoken": "En décembre, Jobs et ses ingénieurs assistent à la démonstration. Ils découvrent l'écran graphique et la souris.",
+   "display": "En décembre, Jobs et ses ingénieurs découvrent l'écran graphique et la souris.",
+   "stats": []
+  },
+  {
+   "spoken": "Apple développe alors ses propres machines, le Lisa puis le Macintosh, avec une interface inspirée de ce qu'ils ont vu.",
+   "display": "Apple développe le Lisa puis le Macintosh, avec une interface inspirée de ce qu'ils ont vu.",
+   "stats": []
+  },
+  {
+   "spoken": "Xerox avait inventé l'ordinateur moderne. Mais c'est Apple qui l'a mis dans toutes les mains ! Dans l'innovation, avoir l'idée ne suffit pas.",
+   "display": "Xerox avait inventé l'ordinateur moderne. Apple l'a mis dans toutes les mains.",
+   "stats": []
   }
+ ],
+ "sources": [
+  "https://www.raskincenter.org/mac/xerox-parc/",
+  "https://www.livingcomputers.org/Blog/What-Really-Happened-Steve-Jobs-@-Xerox-PARC-79.aspx",
+  "https://www.computerhistory.org/revolution/story/348",
+  "https://en.wikipedia.org/wiki/Xerox_Alto"
+ ],
+ "caption": "Xerox a inventé la souris et l'interface graphique. C'est Apple qui en a fait fortune.",
+ "hashtags": [
+  "#trame",
+  "#apple",
+  "#xerox",
+  "#business",
+  "#histoire"
+ ],
+ "yt_title": "Xerox a inventé l'ordinateur moderne… Apple en a profité",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "deep red #D12027",
+  "prompts": [
+   "A research lab in California with palm trees, a few scientists around a table",
+   "An early desktop computer with a mouse, overlapping windows on a screen",
+   "A rack of expensive computers in a lab with a price tag, almost nobody around",
+   "A big check handed from a copier company to a tiny garage startup",
+   "A young man in jeans stepping through the front door of a research lab, scientists welcoming him",
+   "A young man and engineers staring at a screen with a mouse and windows, mouths open",
+   "A small beige computer with a mouse on a desk, sketches of windows on a wall",
+   "A computer in the hands of a crowd, an old lab in the background fading out"
+  ]
+ }
 }

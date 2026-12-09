@@ -1,111 +1,111 @@
 {
-  "slug": "quibi",
-  "title": "Quibi : 1,75 milliard de dollars, fermé en six mois",
-  "accent": "#FF3D7F",
-  "recolor_orange_to_red": false,
-  "scenes": [
-    {
-      "spoken": "Un milliard sept cent cinquante millions de dollars ! C'est ce que Quibi a levé avant même de se lancer.",
-      "display": "1,75 milliard de dollars. C'est ce que Quibi a levé avant même de se lancer.",
-      "stats": [
-        [
-          "1,75 Md$",
-          "LEVÉS AVANT LE LANCEMENT",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "L'idée : des séries de moins de dix minutes, pensées pour le téléphone. Aux commandes, Jeffrey Katzenberg, ancien patron de DreamWorks, et Meg Whitman, ancienne patronne de HP.",
-      "display": "L'idée : des séries de moins de 10 minutes, pensées pour le téléphone.",
-      "stats": [
-        [
-          "< 10 min",
-          "PAR ÉPISODE",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "Disney, NBCUniversal, Warner : une grande partie d'Hollywood investit. Quibi lève même sept cent cinquante millions de dollars de plus, un mois avant son lancement.",
-      "display": "Disney, NBCUniversal, Warner : Hollywood investit. 750 millions de plus un mois avant le lancement.",
-      "stats": []
-    },
-    {
-      "spoken": "Le six avril deux mille vingt, Quibi se lance. En pleine pandémie, alors que tout le monde est confiné chez soi.",
-      "display": "Le 6 avril 2020, Quibi se lance. En pleine pandémie, alors que tout le monde est confiné.",
-      "stats": [
-        [
-          "6 avril 2020",
-          "LANCEMENT",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "Le service est conçu pour les gens en déplacement, dans le métro ou dans la rue. Or, presque personne ne sort !",
-      "display": "Le service est conçu pour les gens en déplacement. Or, presque personne ne sort.",
-      "stats": []
-    },
-    {
-      "spoken": "Les abonnés ne suivent pas. Quibi peine à trouver son public, et même à se faire racheter.",
-      "display": "Les abonnés ne suivent pas. Quibi peine à trouver son public.",
-      "stats": []
-    },
-    {
-      "spoken": "En octobre, six mois seulement après le lancement, Katzenberg et Whitman annoncent la fermeture de l'entreprise.",
-      "display": "En octobre, six mois après le lancement, Katzenberg et Whitman annoncent la fermeture.",
-      "stats": [
-        [
-          "6 mois",
-          "DE VIE",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "Il restait environ trois cent cinquante millions à rendre aux investisseurs. Le reste, près d'un milliard quatre cents millions, était déjà parti.",
-      "display": "Il restait environ 350 millions à rendre aux investisseurs. Près de 1,4 milliard était déjà parti.",
-      "stats": [
-        [
-          "≈ 1,4 Md$",
-          "DÉJÀ DÉPENSÉS",
-          0.1,
-          1.0
-        ]
-      ]
-    }
-  ],
-  "sources": [
-    "https://www.nbcnews.com/news/all/quibi-shutting-down-just-months-after-launching-n1244215",
-    "https://www.npr.org/2020/10/21/926396526/quibi-short-form-streaming-service-shutting-down",
-    "https://au.news.yahoo.com/quibi-shuts-down-why-the-175-billion-streaming-app-failed-104534579.html"
-  ],
-  "caption": "Quibi a levé 1,75 milliard de dollars. Six mois plus tard, tout était fini.",
-  "hashtags": [
-    "#trame",
-    "#quibi",
-    "#startup",
-    "#business",
-    "#histoire"
-  ],
-  "yt_title": "Quibi : 1,75 milliard de dollars partis en six mois",
-  "status": "images-a-faire",
-  "midjourney": {
-    "theme": "rose vif #FF3D7F",
-    "prompts": [
-      "Une montagne de billets en forme de téléphone portable, des silhouettes d'investisseurs en costume",
-      "Un téléphone vertical qui diffuse un petit épisode, un sablier à côté",
-      "Une grande salle de cinéma vide dont les sièges sont remplacés par des téléphones",
-      "Un grand calendrier avec un cercle autour de la date, une ville entière derrière des fenêtres fermées",
-      "Une rue vide avec un homme seul, téléphone à la main, aucun passant",
-      "Une courbe qui reste à plat, des silhouettes qui tournent le dos au téléphone",
-      "Une porte qui se ferme, un panneau « fermé », une lettre ouverte sur une table",
-      "Un coffre-fort ouvert presque vide, quelques billets qui s'envolent"
+ "slug": "quibi",
+ "title": "Quibi : 1,75 milliard de dollars, fermé en six mois",
+ "accent": "#FF3D7F",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "Un milliard sept cent cinquante millions de dollars ! C'est ce que Quibi a levé avant même de se lancer.",
+   "display": "1,75 milliard de dollars. C'est ce que Quibi a levé avant même de se lancer.",
+   "stats": [
+    [
+     "1,75 Md$",
+     "LEVÉS AVANT LE LANCEMENT",
+     0.1,
+     1.0
     ]
+   ]
+  },
+  {
+   "spoken": "L'idée : des séries de moins de dix minutes, pensées pour le téléphone. Aux commandes, Jeffrey Katzenberg, ancien patron de DreamWorks, et Meg Whitman, ancienne patronne de HP.",
+   "display": "L'idée : des séries de moins de 10 minutes, pensées pour le téléphone.",
+   "stats": [
+    [
+     "< 10 min",
+     "PAR ÉPISODE",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Disney, NBCUniversal, Warner : une grande partie d'Hollywood investit. Quibi lève même sept cent cinquante millions de dollars de plus, un mois avant son lancement.",
+   "display": "Disney, NBCUniversal, Warner : Hollywood investit. 750 millions de plus un mois avant le lancement.",
+   "stats": []
+  },
+  {
+   "spoken": "Le six avril deux mille vingt, Quibi se lance. En pleine pandémie, alors que tout le monde est confiné chez soi.",
+   "display": "Le 6 avril 2020, Quibi se lance. En pleine pandémie, alors que tout le monde est confiné.",
+   "stats": [
+    [
+     "6 avril 2020",
+     "LANCEMENT",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Le service est conçu pour les gens en déplacement, dans le métro ou dans la rue. Or, presque personne ne sort !",
+   "display": "Le service est conçu pour les gens en déplacement. Or, presque personne ne sort.",
+   "stats": []
+  },
+  {
+   "spoken": "Les abonnés ne suivent pas. Quibi peine à trouver son public, et même à se faire racheter.",
+   "display": "Les abonnés ne suivent pas. Quibi peine à trouver son public.",
+   "stats": []
+  },
+  {
+   "spoken": "En octobre, six mois seulement après le lancement, Katzenberg et Whitman annoncent la fermeture de l'entreprise.",
+   "display": "En octobre, six mois après le lancement, Katzenberg et Whitman annoncent la fermeture.",
+   "stats": [
+    [
+     "6 mois",
+     "DE VIE",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Il restait environ trois cent cinquante millions à rendre aux investisseurs. Le reste, près d'un milliard quatre cents millions, était déjà parti.",
+   "display": "Il restait environ 350 millions à rendre aux investisseurs. Près de 1,4 milliard était déjà parti.",
+   "stats": [
+    [
+     "≈ 1,4 Md$",
+     "DÉJÀ DÉPENSÉS",
+     0.1,
+     1.0
+    ]
+   ]
   }
+ ],
+ "sources": [
+  "https://www.nbcnews.com/news/all/quibi-shutting-down-just-months-after-launching-n1244215",
+  "https://www.npr.org/2020/10/21/926396526/quibi-short-form-streaming-service-shutting-down",
+  "https://au.news.yahoo.com/quibi-shuts-down-why-the-175-billion-streaming-app-failed-104534579.html"
+ ],
+ "caption": "Quibi a levé 1,75 milliard de dollars. Six mois plus tard, tout était fini.",
+ "hashtags": [
+  "#trame",
+  "#quibi",
+  "#startup",
+  "#business",
+  "#histoire"
+ ],
+ "yt_title": "Quibi : 1,75 milliard de dollars partis en six mois",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "hot pink #FF3D7F",
+  "prompts": [
+   "A mountain of gold coins in front of a startup office, a phone in the center",
+   "A smartphone showing short episodes in tiny frames, a stopwatch",
+   "A group of studio executives shaking hands over a huge stack of money",
+   "An empty city street at night, a giant phone glowing in a locked-down apartment window",
+   "A commuter train completely empty, a phone on a seat with a short video playing",
+   "A tiny audience in front of a phone, empty chairs, a flat rating line",
+   "Two people in suits closing a laptop, a padlock on a streaming app icon",
+   "A large pile of money being split, most of it already gone, a tiny pile left"
+  ]
+ }
 }

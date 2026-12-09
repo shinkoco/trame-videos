@@ -1,111 +1,111 @@
 {
-  "slug": "kodak-appareil-numerique",
-  "title": "Kodak a inventé l'appareil photo numérique, puis ne s'en est pas servi",
-  "accent": "#F7B500",
-  "recolor_orange_to_red": false,
-  "scenes": [
-    {
-      "spoken": "En mille neuf cent soixante-quinze, un jeune ingénieur de Kodak invente l'appareil photo numérique. Il a vingt-quatre ans !",
-      "display": "En 1975, un jeune ingénieur de Kodak invente l'appareil photo numérique. Il a 24 ans.",
-      "stats": [
-        [
-          "1975",
-          "L'APPAREIL NUMÉRIQUE NAÎT",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "Sa machine pèse plusieurs kilos. Il lui faut plus de vingt secondes pour enregistrer une seule image en noir et blanc.",
-      "display": "Sa machine pèse plusieurs kilos. Il lui faut plus de 20 secondes pour enregistrer une seule image en noir et blanc.",
-      "stats": [
-        [
-          "+ 20 s",
-          "POUR UNE SEULE PHOTO",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "Il la montre à ses supérieurs. Leur réaction, selon lui : un intérêt poli, puis la consigne de ne pas trop en parler.",
-      "display": "Il la montre à ses supérieurs. Leur réaction, selon lui : un intérêt poli, puis la consigne de ne pas trop en parler.",
-      "stats": []
-    },
-    {
-      "spoken": "Pour Kodak, le vrai métier, c'est la pellicule. Chaque appareil vendu sert à vendre des rouleaux de film. Un appareil sans film menace tout son modèle.",
-      "display": "Pour Kodak, le vrai métier, c'est la pellicule. Chaque appareil sert à vendre des rouleaux de film. Un appareil sans film menace tout son modèle.",
-      "stats": []
-    },
-    {
-      "spoken": "Kodak dépose un brevet en mille neuf cent soixante-dix-huit, mais ne lance pas le produit. L'entreprise continue de vivre de la pellicule.",
-      "display": "Kodak dépose un brevet en 1978, mais ne lance pas le produit. L'entreprise continue de vivre de la pellicule.",
-      "stats": [
-        [
-          "1978",
-          "BREVET DÉPOSÉ",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "Le numérique finit pourtant par s'imposer. Quand Kodak s'y met vraiment, il est trop tard : ses rivaux ont pris de l'avance.",
-      "display": "Le numérique finit pourtant par s'imposer. Quand Kodak s'y met vraiment, il est trop tard.",
-      "stats": []
-    },
-    {
-      "spoken": "Ironie du sort ! Ce brevet a rapporté des milliards de dollars à Kodak, jusqu'à son expiration en deux mille sept.",
-      "display": "Ironie du sort : ce brevet a rapporté des milliards de dollars à Kodak, jusqu'en 2007.",
-      "stats": [
-        [
-          "2007",
-          "FIN DU BREVET",
-          0.1,
-          1.0
-        ]
-      ]
-    },
-    {
-      "spoken": "En deux mille douze, Kodak se déclare en faillite. L'entreprise qui avait inventé le futur de la photo n'a jamais su s'en servir à temps.",
-      "display": "En 2012, Kodak se déclare en faillite. L'entreprise qui avait inventé le futur de la photo n'a jamais su s'en servir à temps.",
-      "stats": [
-        [
-          "2012",
-          "FAILLITE",
-          0.1,
-          1.0
-        ]
-      ]
-    }
-  ],
-  "sources": [
-    "https://snopes.com/fact-check/eastman-kodak-invented-first-digital-camera/",
-    "https://petapixel.com/2017/09/21/kodak-said-digital-photography-1975/",
-    "https://www.businessinsider.in/This-man-invented-the-digital-camera-in-1975-and-his-bosses-at-Kodak-never-let-it-see-the-light-of-day/articleshow/48520882.cms"
-  ],
-  "caption": "Kodak a inventé l'appareil photo numérique en 1975. Puis l'a laissé dans un tiroir.",
-  "hashtags": [
-    "#trame",
-    "#kodak",
-    "#business",
-    "#histoire",
-    "#innovation"
-  ],
-  "yt_title": "Kodak a inventé l'appareil photo numérique… puis l'a enterré",
-  "status": "images-a-faire",
-  "midjourney": {
-    "theme": "jaune Kodak #F7B500",
-    "prompts": [
-      "Un jeune ingénieur en blouse devant un prototype énorme, bricolé, posé sur une table de labo",
-      "Gros plan sur le prototype : boîtier massif, objectif, magnétophone à cassette, câbles",
-      "Quelques cadres en costume autour d'une table de réunion regardent une machine, l'air sceptique",
-      "Une usine de pellicule : rouleaux de film jaunes empilés, boîtes jaunes Kodak sans logo lisible",
-      "Un tampon de brevet et des documents sur un bureau, une main qui les range dans un tiroir",
-      "Un appareil numérique moderne face à une vieille boîte de pellicule, comme un duel",
-      "Une pile géante de billets qui coule d'un tiroir ouvert",
-      "Une usine vide, portes fermées, un seul rouleau de pellicule au sol"
+ "slug": "kodak-appareil-numerique",
+ "title": "Kodak a inventé l'appareil photo numérique, puis ne s'en est pas servi",
+ "accent": "#F7B500",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "En mille neuf cent soixante-quinze, un jeune ingénieur de Kodak invente l'appareil photo numérique. Il a vingt-quatre ans !",
+   "display": "En 1975, un jeune ingénieur de Kodak invente l'appareil photo numérique. Il a 24 ans.",
+   "stats": [
+    [
+     "1975",
+     "L'APPAREIL NUMÉRIQUE NAÎT",
+     0.1,
+     1.0
     ]
+   ]
+  },
+  {
+   "spoken": "Sa machine pèse plusieurs kilos. Il lui faut plus de vingt secondes pour enregistrer une seule image en noir et blanc.",
+   "display": "Sa machine pèse plusieurs kilos. Il lui faut plus de 20 secondes pour enregistrer une seule image en noir et blanc.",
+   "stats": [
+    [
+     "+ 20 s",
+     "POUR UNE SEULE PHOTO",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Il la montre à ses supérieurs. Leur réaction, selon lui : un intérêt poli, puis la consigne de ne pas trop en parler.",
+   "display": "Il la montre à ses supérieurs. Leur réaction, selon lui : un intérêt poli, puis la consigne de ne pas trop en parler.",
+   "stats": []
+  },
+  {
+   "spoken": "Pour Kodak, le vrai métier, c'est la pellicule. Chaque appareil vendu sert à vendre des rouleaux de film. Un appareil sans film menace tout son modèle.",
+   "display": "Pour Kodak, le vrai métier, c'est la pellicule. Chaque appareil sert à vendre des rouleaux de film. Un appareil sans film menace tout son modèle.",
+   "stats": []
+  },
+  {
+   "spoken": "Kodak dépose un brevet en mille neuf cent soixante-dix-huit, mais ne lance pas le produit. L'entreprise continue de vivre de la pellicule.",
+   "display": "Kodak dépose un brevet en 1978, mais ne lance pas le produit. L'entreprise continue de vivre de la pellicule.",
+   "stats": [
+    [
+     "1978",
+     "BREVET DÉPOSÉ",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Le numérique finit pourtant par s'imposer. Quand Kodak s'y met vraiment, il est trop tard : ses rivaux ont pris de l'avance.",
+   "display": "Le numérique finit pourtant par s'imposer. Quand Kodak s'y met vraiment, il est trop tard.",
+   "stats": []
+  },
+  {
+   "spoken": "Ironie du sort ! Ce brevet a rapporté des milliards de dollars à Kodak, jusqu'à son expiration en deux mille sept.",
+   "display": "Ironie du sort : ce brevet a rapporté des milliards de dollars à Kodak, jusqu'en 2007.",
+   "stats": [
+    [
+     "2007",
+     "FIN DU BREVET",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "En deux mille douze, Kodak se déclare en faillite. L'entreprise qui avait inventé le futur de la photo n'a jamais su s'en servir à temps.",
+   "display": "En 2012, Kodak se déclare en faillite. L'entreprise qui avait inventé le futur de la photo n'a jamais su s'en servir à temps.",
+   "stats": [
+    [
+     "2012",
+     "FAILLITE",
+     0.1,
+     1.0
+    ]
+   ]
   }
+ ],
+ "sources": [
+  "https://snopes.com/fact-check/eastman-kodak-invented-first-digital-camera/",
+  "https://petapixel.com/2017/09/21/kodak-said-digital-photography-1975/",
+  "https://www.businessinsider.in/This-man-invented-the-digital-camera-in-1975-and-his-bosses-at-Kodak-never-let-it-see-the-light-of-day/articleshow/48520882.cms"
+ ],
+ "caption": "Kodak a inventé l'appareil photo numérique en 1975. Puis l'a laissé dans un tiroir.",
+ "hashtags": [
+  "#trame",
+  "#kodak",
+  "#business",
+  "#histoire",
+  "#innovation"
+ ],
+ "yt_title": "Kodak a inventé l'appareil photo numérique… puis l'a enterré",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "amber yellow #F7B500",
+  "prompts": [
+   "A young engineer in a lab holding a bulky early digital camera, a tiny black-and-white screen",
+   "A heavy toaster-sized camera wired to a tape recorder, a clock showing time passing",
+   "A young man showing a device to executives in suits who look polite but uninterested",
+   "A giant film roll at the center of a factory, cameras connected to rolls like a machine",
+   "A patent paper on a desk, a locked drawer, film rolls stacked high",
+   "A wave of digital screens and phones washing over old film boxes",
+   "A pile of gold coins coming out of a patent paper, a court gavel",
+   "A shuttered factory with empty film shelves, a lone camera on the ground"
+  ]
+ }
 }
