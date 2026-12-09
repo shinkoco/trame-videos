@@ -2,7 +2,7 @@
 from PIL import Image, ImageDraw, ImageFont
 import numpy as np, pathlib
 ROOT=pathlib.Path(__file__).resolve().parent.parent
-W,H,M=1080,1920,90
+W,H,M=1080,1920,80
 def make(img_path, accent):
     f=lambda s:ImageFont.truetype(str(ROOT/"assets/fonts/InterDisplay-SemiBold.otf"),s)
     acc=tuple(int(accent.lstrip("#")[i:i+2],16) for i in (0,2,4))
@@ -10,7 +10,7 @@ def make(img_path, accent):
     x0=(im.width-W)//2; y0=(im.height-H)//2; im=im.crop((x0,y0,x0+W,y0+H))
     g=np.linspace(0.45,0.93,H)[:,None,None]; A=Image.fromarray((np.asarray(im).astype(float)*(1-g)).astype("uint8")).convert("RGBA")
     d=ImageDraw.Draw(A)
-    L=Image.open(ROOT/"assets/logo_blanc.png").convert("RGBA"); lw=520; L=L.resize((lw,int(L.height*lw/L.width)),Image.LANCZOS); A.paste(L,(M,170),L)
+    # le logo est ajouté par build_video (même position/taille que dans la vidéo)
     d.text((M,1060),"Tu veux",font=f(112),fill="white"); d.text((M,1180),"la suite ?",font=f(112),fill="white")
     x,y,w,h=M,1360,470,116; d.rounded_rectangle([x,y,x+w,y+h],radius=h//2,fill=acc)
     d.text((x+48,y+h//2),"S’abonner",font=f(44),fill="white",anchor="lm")

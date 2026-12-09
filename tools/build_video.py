@@ -24,7 +24,7 @@ def recolor(im):
     return Image.fromarray(hsv.astype(np.uint8),"HSV").convert("RGB")
 _lg=Image.open(ROOT/"assets/logo_blanc.png").convert("RGBA"); LOGO=_lg.resize((230,int(_lg.height*230/_lg.width)),Image.LANCZOS)
 sys.path.insert(0,str(ROOT/"tools")); import end_screen
-ENDIMG=end_screen.make(ROOT/f"histoires/{SLUG}/images/{len(SC['scenes'])}.png",SC.get("accent","#EE491D"))
+ENDIMG=end_screen.make(ROOT/f"histoires/{SLUG}/images/{len(SC['scenes'])}.png",SC.get("accent","#EE491D")); ENDIMG.alpha_composite(LOGO,(80,150))
 FONT=str(ROOT/"assets/fonts/Montserrat.ttf")
 _fc={}
 def mont(sz,w=800):
@@ -148,7 +148,7 @@ def render(path,start=0,end=None,fps=FPS):
     for n in range(n0,n1):
         t=n/fps
         if t>=NARR:
-            a=min(1,(t-NARR)/0.4); last=scene_frame(N-1,1.0).convert("RGBA"); last.alpha_composite(gradimg)
+            a=min(1,(t-NARR)/0.4); last=scene_frame(N-1,1.0).convert("RGBA"); last.alpha_composite(gradimg); last.alpha_composite(LOGO,(80,150))
             fr=Image.blend(last,ENDIMG,a); p.stdin.write(fr.convert("RGB").tobytes()); continue
         k=max(i for i in range(N) if bounds[i]<=t+1e-9)
         dur=bounds[k+1]-bounds[k]
