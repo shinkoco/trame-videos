@@ -23,7 +23,8 @@ def recolor(im):
     hsv[...,1]=np.clip(hsv[...,1]+(255-hsv[...,1])*0.12*w,0,255)
     return Image.fromarray(hsv.astype(np.uint8),"HSV").convert("RGB")
 _lg=Image.open(ROOT/"assets/logo_blanc.png").convert("RGBA"); LOGO=_lg.resize((230,int(_lg.height*230/_lg.width)),Image.LANCZOS)
-ENDIMG=Image.open(ROOT/"assets/end_screen.png").convert("RGBA")
+sys.path.insert(0,str(ROOT/"tools")); import end_screen
+ENDIMG=end_screen.make(ROOT/f"histoires/{SLUG}/images/{len(SC['scenes'])}.png",SC.get("accent","#EE491D"))
 FONT=str(ROOT/"assets/fonts/Montserrat.ttf")
 _fc={}
 def mont(sz,w=800):
