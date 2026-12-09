@@ -16,8 +16,8 @@ Comptes Zernio (ne JAMAIS toucher aux autres) : TikTok `6b14370d9ce8f574021d1435
 5. Hébergement : branche orpheline `publish` (voir REPLIK RUNBOOK) avec `AAAA-MM-JJ/<slug>.mp4`, URL `https://raw.githubusercontent.com/shinkoco/trame-videos/publish/AAAA-MM-JJ/<slug>.mp4` (attendre 200).
 
 ## Publication (tout en automatique, jamais de brouillon)
-- TikTok : 1 post programmé à **18:00** Europe/Paris (`call_tool posts_create_post`, scheduled_for + timezone ; `tiktok_settings` : draft false, privacyLevel PUBLIC_TO_EVERYONE, allowComment/Duet/Stitch true, contentPreviewConfirmed true, expressConsentGiven true). Légende = `caption` + hashtags du script.json. Jamais #fyp #pourtoi #viral #shorts. 3 à 5 hashtags spécifiques au sujet par vidéo.
-- YouTube (Zernio) : 1 Short à **18:10**, titre = `yt_title` (≤ 95 car.), description = caption + « Trame : des histoires bien réelles. Abonne-toi. » + hashtags, catégorie Éducation (27), public, non destiné aux enfants. En cas d'erreur de paramètres, `search_tools` « create post » pour les noms exacts.
+- TikTok : 1 post programmé à l'**heure du jour** (table ci-dessous, Europe/Paris) (`call_tool posts_create_post`, scheduled_for + timezone ; `tiktok_settings` : draft false, privacyLevel PUBLIC_TO_EVERYONE, allowComment/Duet/Stitch true, contentPreviewConfirmed true, expressConsentGiven true). Légende = `caption` + hashtags du script.json. Jamais #fyp #pourtoi #viral #shorts. 3 à 5 hashtags spécifiques au sujet par vidéo.
+- YouTube (Zernio) : 1 Short à l'heure TikTok **+10 min**, titre = `yt_title` (≤ 95 car.), description = caption + « Trame : des histoires bien réelles. Abonne-toi. » + hashtags, catégorie Éducation (27), public, non destiné aux enfants. En cas d'erreur de paramètres, `search_tools` « create post » pour les noms exacts.
 - Avant d'envoyer : lister les posts du compte, jamais deux posts sur le même créneau. Vérifier le statut « scheduled ».
 - Après : `status: "publie"` dans le script.json, ajouter la ligne dans `published.json` (date, slug, ids des posts), commit + push.
 
@@ -26,3 +26,20 @@ Comptes Zernio (ne JAMAIS toucher aux autres) : TikTok `6b14370d9ce8f574021d1435
 - Narration : événement déclencheur, enjeu, retournement, conclusion.
 - Originalité : pas d'anecdote déjà racontée partout sans angle neuf.
 - La production automatique ne valide JAMAIS les faits à la place de la recherche : tout nouveau script est écrit avec des sources vérifiées.
+
+
+## Heures de publication (tournantes, basées sur l'analyse Zernio du 09/12/2026)
+Heure Europe/Paris, TikTok ; YouTube = +10 min. Une heure différente selon le jour pour capter plusieurs moments d'audience.
+
+| Jour | TikTok |
+|---|---|
+| Lundi | 11:00 |
+| Mardi | 18:00 |
+| Mercredi | 18:00 |
+| Jeudi | 20:00 |
+| Vendredi | 12:00 |
+| Samedi | 21:00 |
+| Dimanche | 18:00 |
+
+Si l'heure du jour est déjà passée au moment de programmer, publier au prochain créneau libre du jour (min. 15 min plus tard). Ne jamais programmer dans le passé.
+Après 14 jours de vidéos Trame : relancer `analytics_get_best_time_to_post` sur tiktok trame_fr et youtube trame_fr (comptes Zernio), puis remplacer cette table par les créneaux qui marchent vraiment pour Trame, en gardant un jour d'exploration par semaine.
