@@ -16,7 +16,7 @@ Comptes Zernio (ne JAMAIS toucher aux autres) : TikTok `6b14370d9ce8f574021d1435
 5. Hébergement : branche orpheline `publish` (voir REPLIK RUNBOOK) avec `AAAA-MM-JJ/<slug>.mp4`, URL `https://raw.githubusercontent.com/shinkoco/trame-videos/publish/AAAA-MM-JJ/<slug>.mp4` (attendre 200).
 
 ## Publication (tout en automatique, jamais de brouillon)
-- TikTok : 1 post programmé à **18:00** Europe/Paris (`call_tool posts_create_post`, scheduled_for + timezone ; `tiktok_settings` : draft false, privacyLevel PUBLIC_TO_EVERYONE, allowComment/Duet/Stitch true, contentPreviewConfirmed true, expressConsentGiven true). Légende = `caption` + hashtags du script.json. Jamais #fyp #pourtoi #viral.
+- TikTok : 1 post programmé à **18:00** Europe/Paris (`call_tool posts_create_post`, scheduled_for + timezone ; `tiktok_settings` : draft false, privacyLevel PUBLIC_TO_EVERYONE, allowComment/Duet/Stitch true, contentPreviewConfirmed true, expressConsentGiven true). Légende = `caption` + hashtags du script.json. Jamais #fyp #pourtoi #viral #shorts. 3 à 5 hashtags spécifiques au sujet par vidéo.
 - YouTube (Zernio) : 1 Short à **18:10**, titre = `yt_title` (≤ 95 car.), description = caption + « Trame : des histoires bien réelles. Abonne-toi. » + hashtags, catégorie Éducation (27), public, non destiné aux enfants. En cas d'erreur de paramètres, `search_tools` « create post » pour les noms exacts.
 - Avant d'envoyer : lister les posts du compte, jamais deux posts sur le même créneau. Vérifier le statut « scheduled ».
 - Après : `status: "publie"` dans le script.json, ajouter la ligne dans `published.json` (date, slug, ids des posts), commit + push.
