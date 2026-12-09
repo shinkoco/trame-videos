@@ -1,0 +1,104 @@
+{
+ "slug": "lego-sauvetage-2004",
+ "title": "Lego : au bord de la faillite en 2004",
+ "accent": "#00B140",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "En deux mille trois, Lego perd près d'un quart de son chiffre d'affaires : un milliard six cents millions de couronnes danoises de perte d'exploitation, pour six milliards huit cents millions de ventes.",
+   "display": "En 2003, Lego perd près d'un quart de son chiffre d'affaires : 1,6 milliard de couronnes danoises de perte d'exploitation, pour 6,8 milliards de ventes.",
+   "stats": [
+    [
+     "1,6 Md DKK",
+     "DE PERTE EN 2003",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Pourtant, la marque est mondialement connue. Mais son premier déficit annuel date de mille neuf cent quatre-vingt-dix-huit, et la situation ne s'est pas arrangée depuis.",
+   "display": "Pourtant, la marque est mondialement connue. Mais son premier déficit annuel date de 1998, et la situation ne s'est pas arrangée depuis.",
+   "stats": [
+    [
+     "1998",
+     "PREMIER DÉFICIT ANNUEL",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Elle s'est éparpillée : vêtements, nouveaux produits en tout genre, toujours plus de pièces. Le nombre d'articles augmente, mais pas les ventes.",
+   "display": "Elle s'est éparpillée : vêtements, nouveaux produits en tout genre, toujours plus de pièces. Le nombre d'articles augmente, mais pas les ventes.",
+   "stats": []
+  },
+  {
+   "spoken": "Certains kits coûtent même plus cher à fabriquer que leur prix de vente. Personne, dans l'entreprise, ne le savait vraiment.",
+   "display": "Certains kits coûtent même plus cher à fabriquer que leur prix de vente. Personne, dans l'entreprise, ne le savait vraiment.",
+   "stats": []
+  },
+  {
+   "spoken": "La dette atteint environ cinq milliards de couronnes. En deux mille quatre, l'entreprise est au bord de la faillite !",
+   "display": "La dette atteint environ 5 milliards de couronnes. En 2004, l'entreprise est au bord de la faillite !",
+   "stats": [
+    [
+     "5 Md DKK",
+     "DE DETTE",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Un nouveau patron arrive : Jørgen Vig Knudstorp. Il a trente-cinq ans, c'est un ancien consultant, et il n'a aucun lien avec la famille fondatrice.",
+   "display": "Un nouveau patron arrive : Jørgen Vig Knudstorp. Il a 35 ans, c'est un ancien consultant, et il n'a aucun lien avec la famille fondatrice.",
+   "stats": [
+    [
+     "35 ans",
+     "LE NOUVEAU PATRON, 2004",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Sa méthode : moins de produits, plus de rigueur. Il revient à la brique, le cœur du métier, et vend les parcs d'attractions pour redresser les comptes.",
+   "display": "Sa méthode : moins de produits, plus de rigueur. Il revient à la brique, le cœur du métier, et vend les parcs d'attractions pour redresser les comptes.",
+   "stats": []
+  },
+  {
+   "spoken": "Le pari réussit : Lego repasse dans le vert et devient l'un des fabricants de jouets les plus rentables du monde. Preuve qu'on peut sauver une marque en faisant moins, mais mieux !",
+   "display": "Le pari réussit : Lego repasse dans le vert et devient l'un des fabricants de jouets les plus rentables du monde. On peut sauver une marque en faisant moins, mais mieux !",
+   "stats": []
+  }
+ ],
+ "sources": [
+  "https://www.irishtimes.com/business/another-brick-in-the-wall-1.643471",
+  "https://www.library.hbs.edu/working-knowledge/hbs-cases-lego",
+  "https://www.entrepreneur.com/article/231447"
+ ],
+ "caption": "Lego a failli disparaître en 2004. Comment il s'est sauvé.",
+ "hashtags": [
+  "#trame",
+  "#lego",
+  "#faillite",
+  "#business",
+  "#histoire"
+ ],
+ "yt_title": "Lego : comment la marque a évité la faillite",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "vert vif #00B140",
+  "prompts": [
+   "Une montagne de briques de jeu colorées qui s'effondre, une courbe rouge qui plonge dans le fond",
+   "Un grand château de briques au sommet d'une colline, un panneau avec un petit trait rouge vers le bas",
+   "Des briques en forme de vêtements, de robots, de fusées, un grand désordre de produits sur une table",
+   "Une boîte de jouets ouverte, une calculatrice, un homme qui compare un prix et un coût avec un air inquiet",
+   "Un grand coffre rempli de pièces avec un gros trou, une chaîne attachée à une brique",
+   "Un jeune homme en costume qui entre dans une usine de jouets, une ombre de famille derrière une porte",
+   "Une grande brique de jeu au centre d'une table, des parcs d'attractions miniatures qu'on emballe",
+   "Un grand mur de briques qui monte, un coffre plein, une silhouette de jeune patron en haut de l'escalier"
+  ]
+ }
+}

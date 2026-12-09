@@ -1,0 +1,104 @@
+{
+ "slug": "post-it",
+ "title": "Le Post-it : une colle ratée",
+ "accent": "#FFE14D",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "En mille neuf cent soixante-huit, un chimiste du groupe 3M, Spencer Silver, cherche une colle ultra-forte. Il en fabrique une… très faible.",
+   "display": "En 1968, un chimiste du groupe 3M, Spencer Silver, cherche une colle ultra-forte. Il en fabrique une… très faible.",
+   "stats": [
+    [
+     "1968",
+     "UNE COLLE TROP FAIBLE",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Elle colle, mais se décolle facilement, sans laisser de trace. Elle peut même servir plusieurs fois. Personne chez 3M ne sait quoi en faire.",
+   "display": "Elle colle, mais se décolle facilement, sans laisser de trace. Elle peut même servir plusieurs fois. Personne chez 3M ne sait quoi en faire.",
+   "stats": []
+  },
+  {
+   "spoken": "Pendant des années, Silver présente sa colle en interne, convaincu qu'elle servira un jour. Mais personne n'a d'idée de produit.",
+   "display": "Pendant des années, Silver présente sa colle en interne, convaincu qu'elle servira un jour. Mais personne n'a d'idée de produit.",
+   "stats": []
+  },
+  {
+   "spoken": "En mille neuf cent soixante-quatorze, un autre chercheur, Art Fry, chante à la chorale de son église. Ses marque-pages en papier n'arrêtent pas de tomber de son recueil de chants.",
+   "display": "En 1974, un autre chercheur, Art Fry, chante à la chorale de son église. Ses marque-pages en papier n'arrêtent pas de tomber de son recueil de chants.",
+   "stats": [
+    [
+     "1974",
+     "LE DÉCLIC D'ART FRY",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Fry repense alors à la colle de Silver. Un marque-page qui tient, mais qui ne ruine pas la page ! Il fabrique ses premiers prototypes.",
+   "display": "Fry repense alors à la colle de Silver. Un marque-page qui tient, mais qui ne ruine pas la page ! Il fabrique ses premiers prototypes.",
+   "stats": []
+  },
+  {
+   "spoken": "Premier test : en mille neuf cent soixante-dix-sept, les petits papiers sont vendus dans quatre villes. Les ventes sont décevantes.",
+   "display": "Premier test : en 1977, les petits papiers sont vendus dans 4 villes. Les ventes sont décevantes.",
+   "stats": [
+    [
+     "1977",
+     "TEST EN 4 VILLES : ÉCHEC",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "3M change de méthode. À Boise, dans l'Idaho, elle distribue des échantillons gratuits, et là, les gens en redemandent. En mille neuf cent quatre-vingt, le Post-it est lancé dans tout le pays.",
+   "display": "3M change de méthode. À Boise, dans l'Idaho, elle distribue des échantillons gratuits, et là, les gens en redemandent. En 1980, le Post-it est lancé dans tout le pays.",
+   "stats": [
+    [
+     "1980",
+     "LANCEMENT NATIONAL",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Une colle ratée, une chorale, et un produit qu'on trouve aujourd'hui dans presque tous les bureaux du monde ! L'échec d'hier est parfois l'idée de demain.",
+   "display": "Une colle ratée, une chorale, et un produit qu'on trouve aujourd'hui dans presque tous les bureaux du monde ! L'échec d'hier est parfois l'idée de demain.",
+   "stats": []
+  }
+ ],
+ "sources": [
+  "https://www.3m.com/3M/en_US/post-it-us/ideas/the-story-of-post-it/",
+  "https://www.britannica.com/story/the-invention-of-post-it-notes",
+  "https://www.history.com/news/post-it-notes-accidental-invention"
+ ],
+ "caption": "Une colle ratée est devenue le Post-it, présent dans tous les bureaux.",
+ "hashtags": [
+  "#trame",
+  "#postit",
+  "#3m",
+  "#invention",
+  "#histoire"
+ ],
+ "yt_title": "Post-it : l'histoire d'une colle ratée devenue géniale",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "jaune vif #FFE14D",
+  "prompts": [
+   "Un chimiste en blouse devant une éprouvette, un petit papier qui tient à peine sur un mur",
+   "Un petit carré de papier collé puis décollé plusieurs fois, un laboratoire en arrière-plan",
+   "Un homme qui présente une feuille devant une salle de collègues qui secouent la tête",
+   "Une chorale dans une église, des marque-pages en papier qui tombent d'un livre de chants",
+   "Une ampoule allumée au-dessus d'un homme, un petit carré de papier collé dans un livre ouvert",
+   "Une carte de quatre villes, des petits papiers sur des étagères de magasin, un point d'interrogation",
+   "Une grande boîte d'échantillons gratuits qu'on distribue dans une rue, des mains qui s'en saisissent",
+   "Un bureau couvert de petits papiers colorés, un grand mur de notes qui monte"
+  ]
+ }
+}

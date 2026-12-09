@@ -1,0 +1,104 @@
+{
+ "slug": "pepsi-flotte-sovietique",
+ "title": "Pepsi et la flotte soviétique",
+ "accent": "#2EC4B6",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "En mille neuf cent cinquante-neuf, Nixon et Khrouchtchev goûtent du Pepsi à Moscou, et le patron de Pepsi, Donald Kendall, voit une occasion en or.",
+   "display": "En 1959, Nixon et Khrouchtchev goûtent du Pepsi à Moscou, et le patron de Pepsi, Donald Kendall, voit une occasion en or.",
+   "stats": [
+    [
+     "1959",
+     "LE PEPSI DE MOSCOU",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Treize ans plus tard, en mille neuf cent soixante-douze, Pepsi devient le premier produit de consommation américain vendu en Union soviétique !",
+   "display": "13 ans plus tard, en 1972, Pepsi devient le premier produit de consommation américain vendu en Union soviétique !",
+   "stats": [
+    [
+     "1972",
+     "PREMIER PRODUIT AMÉRICAIN",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Le problème : le rouble ne vaut rien à l'étranger. Les Soviétiques ne peuvent pas payer en dollars. Alors Pepsi accepte de la vodka, la Stolichnaya, qu'elle revend aux États-Unis.",
+   "display": "Le problème : le rouble ne vaut rien à l'étranger. Les Soviétiques ne peuvent pas payer en dollars. Alors Pepsi accepte de la vodka, la Stolichnaya, qu'elle revend aux États-Unis.",
+   "stats": []
+  },
+  {
+   "spoken": "Mais en mille neuf cent quatre-vingt-neuf, la vodka ne suffit plus. L'Union soviétique veut un nouvel accord, plus gros, et n'a toujours pas de devises.",
+   "display": "Mais en 1989, la vodka ne suffit plus. L'Union soviétique veut un nouvel accord, plus gros, et n'a toujours pas de devises.",
+   "stats": []
+  },
+  {
+   "spoken": "Alors elle propose autre chose : des navires de guerre ! Selon la presse de l'époque : dix-sept sous-marins, un croiseur, une frégate et un destroyer.",
+   "display": "Alors elle propose autre chose : des navires de guerre ! Selon la presse de l'époque : 17 sous-marins, un croiseur, une frégate et un destroyer.",
+   "stats": [
+    [
+     "17",
+     "SOUS-MARINS, SELON LA PRESSE",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "En échange, Pepsi s'engage à acheter pour environ trois milliards de dollars de produits soviétiques. Les vieux bateaux sont revendus pour la ferraille.",
+   "display": "En échange, Pepsi s'engage à acheter pour environ 3 milliards de dollars de produits soviétiques. Les vieux bateaux sont revendus pour la ferraille.",
+   "stats": [
+    [
+     "3 Md$",
+     "L'ACCORD, SELON LA PRESSE",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Dans la presse, une phrase court : Pepsi aurait la sixième flotte militaire du monde. C'est une blague, une légende : la compagnie n'a jamais piloté un seul navire de guerre.",
+   "display": "Dans la presse, une phrase court : Pepsi aurait la 6e flotte militaire du monde. C'est une blague, une légende : la compagnie n'a jamais piloté un seul navire de guerre.",
+   "stats": []
+  },
+  {
+   "spoken": "Une chose est sûre : quand on n'a pas d'argent, on trouve d'autres façons de payer. Et un patron malin saura toujours y voir un contrat !",
+   "display": "Une chose est sûre : quand on n'a pas d'argent, on trouve d'autres façons de payer. Et un patron malin saura toujours y voir un contrat !",
+   "stats": []
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pepsi_in_the_Soviet_Union",
+  "https://www.nytimes.com/1989/05/09/business/pepsico-soviet-deal.html",
+  "https://www.history.com/news/pepsi-soviet-union-navy"
+ ],
+ "caption": "Pepsi a payé en vodka, puis en navires de guerre. La vraie histoire.",
+ "hashtags": [
+  "#trame",
+  "#pepsi",
+  "#urss",
+  "#business",
+  "#histoire"
+ ],
+ "yt_title": "Pepsi paie en navires de guerre : la vraie histoire",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "turquoise #2EC4B6",
+  "prompts": [
+   "Une bouteille de soda géante au centre de la Place Rouge, deux hommes en costume qui trinquent",
+   "Une bouteille de soda dans un magasin soviétique, une longue file d'attente de clients",
+   "Des caisses de bouteilles de vodka dans un port, un camion de livraison, un panneau de prix",
+   "Une carte de l'Union soviétique avec une grande bouteille de soda, un homme qui signe un contrat",
+   "Une flotte de sous-marins alignés dans un port, une bouteille de soda posée sur le pont",
+   "Un navire de guerre remorqué vers un chantier de ferraille, des cheminées de fonderie",
+   "Un petit navire en forme de bouteille de soda sur une mer calme, un point d'interrogation",
+   "Un homme d'affaires souriant devant un dossier de contrat, une mer bleue et un navire au loin"
+  ]
+ }
+}

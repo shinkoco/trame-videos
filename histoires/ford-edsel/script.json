@@ -1,0 +1,97 @@
+{
+ "slug": "ford-edsel",
+ "title": "Edsel : la voiture qui a ruiné Ford",
+ "accent": "#FF5A5F",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "Le quatre septembre mille neuf cent cinquante-sept, Ford lance une toute nouvelle marque : Edsel, du nom du fils d'Henry Ford. Une campagne de pub géante la précède.",
+   "display": "Le 4 septembre 1957, Ford lance une toute nouvelle marque : Edsel, du nom du fils d'Henry Ford. Une campagne de pub géante la précède.",
+   "stats": [
+    [
+     "4 sept. 1957",
+     "LANCEMENT D'EDSEL",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Pendant des mois, le public est intrigué : on ne montre pas la voiture, on la présente comme la voiture de demain.",
+   "display": "Pendant des mois, le public est intrigué : on ne montre pas la voiture, on la présente comme la voiture de demain.",
+   "stats": []
+  },
+  {
+   "spoken": "Ford a tout misé : plusieurs années de développement, des centaines de concessionnaires, un budget immense. L'enjeu : concurrencer General Motors sur le milieu de gamme.",
+   "display": "Ford a tout misé : plusieurs années de développement, des centaines de concessionnaires, un budget immense. L'enjeu : concurrencer General Motors sur le milieu de gamme.",
+   "stats": []
+  },
+  {
+   "spoken": "Mais le jour J, la déception est immense. Le style de la calandre, une grille verticale en ovale, fait rire plus qu'elle ne séduit.",
+   "display": "Mais le jour J, la déception est immense. Le style de la calandre, une grille verticale en ovale, fait rire plus qu'elle ne séduit.",
+   "stats": []
+  },
+  {
+   "spoken": "L'économie américaine entre en récession, et les acheteurs boudent les voitures chères et gourmandes en carburant. Mauvais timing pour une nouvelle marque !",
+   "display": "L'économie américaine entre en récession, et les acheteurs boudent les voitures chères et gourmandes en carburant. Mauvais timing pour une nouvelle marque !",
+   "stats": []
+  },
+  {
+   "spoken": "Résultat : environ cent seize mille Edsel vendues en tout, alors que Ford en visait plus de deux cent mille par an pour être rentable.",
+   "display": "Résultat : environ 116 000 Edsel vendues en tout, alors que Ford en visait plus de 200 000 par an pour être rentable.",
+   "stats": [
+    [
+     "≈ 116 000",
+     "EDSEL VENDUES, AU TOTAL",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "En novembre mille neuf cent cinquante-neuf, soit à peine deux ans plus tard, Ford arrête la production. La perte : au moins deux cent cinquante millions de dollars, selon les estimations.",
+   "display": "En novembre 1959, soit à peine 2 ans plus tard, Ford arrête la production. La perte : au moins 250 millions de dollars, selon les estimations.",
+   "stats": [
+    [
+     "≥ 250 M$",
+     "DE PERTES, SELON LES ESTIMATIONS",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Le nom Edsel est devenu un mot du vocabulaire américain pour dire « fiasco ». Même avec des millions, on ne vend pas une voiture que personne n'attend !",
+   "display": "Le nom Edsel est devenu un mot du vocabulaire américain pour dire « fiasco ». Même avec des millions, on ne vend pas ce que personne n'attend !",
+   "stats": []
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Edsel",
+  "https://www.history.com/news/edsel-ford-failure",
+  "https://www.britannica.com/topic/Edsel"
+ ],
+ "caption": "L'Edsel : le plus célèbre fiasco automobile, 250 millions de pertes.",
+ "hashtags": [
+  "#trame",
+  "#ford",
+  "#edsel",
+  "#automobile",
+  "#business"
+ ],
+ "yt_title": "Ford Edsel : la voiture qui a coûté 250 millions",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "corail #FF5A5F",
+  "prompts": [
+   "Une voiture rétro recouverte d'un grand drap au centre d'une salle de présentation, un public curieux",
+   "Un panneau publicitaire géant sur une route avec un point d'interrogation, une voiture cachée derrière",
+   "Une usine automobile, un plan de ville avec des centaines de concessions, un immense chantier",
+   "Une voiture rétro avec une grande calandre ovale, un public qui rit",
+   "Un parking de concession plein de voitures invendues, un graphique qui plonge",
+   "Une pile de factures et de voitures empilées, une balance qui penche",
+   "Une chaîne de montage arrêtée, un cadenas sur la porte de l'usine, un panneau « fermé »",
+   "Une vieille voiture isolée sur une route vide au coucher du soleil"
+  ]
+ }
+}

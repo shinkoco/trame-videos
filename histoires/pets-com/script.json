@@ -1,0 +1,118 @@
+{
+ "slug": "pets-com",
+ "title": "Pets.com : de la Bourse à la faillite en 268 jours",
+ "accent": "#FF8A00",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "Janvier deux mille : un site pour animaux de compagnie dépense un million deux cent mille dollars pour une seule publicité au Super Bowl !",
+   "display": "Janvier 2000 : un site pour animaux dépense 1,2 million de dollars pour une seule pub au Super Bowl !",
+   "stats": [
+    [
+     "1,2 M$",
+     "UNE PUB AU SUPER BOWL",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Son slogan : « Parce que les animaux ne savent pas conduire ». Sa mascotte, une marionnette-chaussette qui parle dans un micro.",
+   "display": "Son slogan : « Parce que les animaux ne savent pas conduire ». Sa mascotte : une marionnette-chaussette avec un micro.",
+   "stats": []
+  },
+  {
+   "spoken": "La marionnette a même son ballon géant à la parade de Thanksgiving de Macy's, en mille neuf cent quatre-vingt-dix-neuf. Elle passe aussi à la télévision.",
+   "display": "La marionnette a même son ballon géant à la parade de Thanksgiving de Macy's, en 1999. Elle passe aussi à la télé.",
+   "stats": [
+    [
+     "1999",
+     "BALLON À LA PARADE DE MACY'S",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Le dix février deux mille, Pets.com entre en Bourse à onze dollars l'action et lève quatre-vingt-deux millions et demi de dollars.",
+   "display": "Le 10 février 2000, Pets.com entre en Bourse à 11 $ l'action et lève 82,5 millions de dollars.",
+   "stats": [
+    [
+     "82,5 M$",
+     "LEVÉS EN BOURSE",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Le problème : le site dépense bien plus qu'il ne gagne. Sur les neuf premiers mois de deux mille, il perd cent quarante-sept millions de dollars.",
+   "display": "Le problème : le site dépense bien plus qu'il ne gagne. Sur les 9 premiers mois de 2000, il perd 147 millions de dollars.",
+   "stats": [
+    [
+     "147 M$",
+     "PERDUS EN 9 MOIS",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Les investisseurs ne suivent plus. L'action tombe sous un dollar, et n'y remonte jamais.",
+   "display": "Les investisseurs ne suivent plus. L'action tombe sous 1 $, et n'y remonte jamais.",
+   "stats": []
+  },
+  {
+   "spoken": "Le sept novembre deux mille, l'entreprise annonce sa fermeture. Les commandes s'arrêtent deux jours plus tard, et deux cent cinquante-cinq des trois cent vingt salariés sont licenciés.",
+   "display": "Le 7 novembre 2000, l'entreprise annonce sa fermeture. Les commandes s'arrêtent 2 jours plus tard, et 255 des 320 salariés sont licenciés.",
+   "stats": [
+    [
+     "255 / 320",
+     "SALARIÉS LICENCIÉS",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Entre l'entrée en Bourse et la liquidation, il s'écoule deux cent soixante-huit jours ! Moins de neuf mois. Une pub géniale ne remplace pas un modèle qui gagne de l'argent.",
+   "display": "Entre l'entrée en Bourse et la liquidation : 268 jours ! Moins de 9 mois. Une pub géniale ne remplace pas un modèle qui gagne de l'argent.",
+   "stats": [
+    [
+     "268 jours",
+     "DE LA BOURSE À LA LIQUIDATION",
+     0.1,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pets.com",
+  "https://money.cnn.com/galleries/2010/technology/1003/gallery.dot_com_busts/index.html",
+  "https://money.cnn.com/2000/02/14/technology/pets/index.htm"
+ ],
+ "caption": "Pets.com : 268 jours entre son entrée en Bourse et sa liquidation.",
+ "hashtags": [
+  "#trame",
+  "#petscom",
+  "#dotcom",
+  "#business",
+  "#histoire"
+ ],
+ "yt_title": "Pets.com : de la Bourse à la faillite en 268 jours",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "orange chaud #FF8A00",
+  "prompts": [
+   "Une marionnette-chaussette géante devant un stade rempli de spectateurs, des billets qui s'envolent",
+   "Une marionnette-chaussette avec un micro, un chien et un chat qui l'écoutent, un camion de livraison",
+   "Un énorme ballon de marionnette qui flotte au-dessus d'une parade dans une grande avenue de ville",
+   "Une cloche de Bourse, une foule de traders qui applaudissent, un tableau de cours qui monte",
+   "Une pile de billets qui fond comme une bougie, une balance déséquilibrée, des colis qui s'empilent",
+   "Une courbe qui plonge, un homme qui regarde un écran rouge, des feuilles qui tombent",
+   "Un entrepôt qui ferme, des cartons vides, des employés qui sortent avec leurs affaires",
+   "Un calendrier de 268 jours dont les pages s'envolent, une marionnette-chaussette abandonnée sur le sol"
+  ]
+ }
+}

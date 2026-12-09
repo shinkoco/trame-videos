@@ -1,0 +1,104 @@
+{
+ "slug": "intel-pentium",
+ "title": "Pentium : le bug à 475 millions",
+ "accent": "#6C8CFF",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "Octobre mille neuf cent quatre-vingt-quatorze. Un professeur de mathématiques, Thomas Nicely, calcule des nombres premiers avec son nouvel ordinateur Pentium. Ses résultats sont faux.",
+   "display": "Octobre 1994. Un professeur de mathématiques, Thomas Nicely, calcule des nombres premiers avec son nouvel ordinateur Pentium. Ses résultats sont faux.",
+   "stats": [
+    [
+     "Oct. 1994",
+     "LE PROF DÉCOUVRE LE BUG",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Après des semaines de vérifications, il comprend : c'est la puce elle-même qui se trompe, dans certaines divisions à virgule flottante !",
+   "display": "Après des semaines de vérifications, il comprend : c'est la puce elle-même qui se trompe, dans certaines divisions à virgule flottante !",
+   "stats": []
+  },
+  {
+   "spoken": "Le trente octobre, il prévient Intel. L'entreprise répond que le bug est connu en interne, mais qu'il est très rare et ne concerne presque personne.",
+   "display": "Le 30 octobre, il prévient Intel. L'entreprise répond que le bug est connu en interne, mais qu'il est très rare et ne concerne presque personne.",
+   "stats": [
+    [
+     "30 oct.",
+     "NICELY PRÉVIENT INTEL",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Nicely partage son histoire sur Internet. En quelques semaines, la presse et la télévision s'en emparent. Le grand public découvre que son ordinateur peut mal compter.",
+   "display": "Nicely partage son histoire sur Internet. En quelques semaines, la presse et la télévision s'en emparent. Le grand public découvre que son ordinateur peut mal compter.",
+   "stats": []
+  },
+  {
+   "spoken": "Intel propose d'abord de remplacer la puce seulement pour ceux qui prouvent qu'ils en ont vraiment besoin. Les clients sont furieux.",
+   "display": "Intel propose d'abord de remplacer la puce seulement pour ceux qui prouvent qu'ils en ont vraiment besoin. Les clients sont furieux.",
+   "stats": []
+  },
+  {
+   "spoken": "Le douze décembre, IBM suspend la vente de ses ordinateurs Pentium. Elle estime que le bug peut frapper bien plus souvent qu'Intel ne le dit.",
+   "display": "Le 12 décembre, IBM suspend la vente de ses ordinateurs Pentium. Elle estime que le bug peut frapper bien plus souvent qu'Intel ne le dit.",
+   "stats": [
+    [
+     "12 déc.",
+     "IBM SUSPEND SES VENTES",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Le vingt décembre, Intel cède : elle remplace la puce pour tous ceux qui la demandent. Facture : quatre cent soixante-quinze millions de dollars !",
+   "display": "Le 20 décembre, Intel cède : elle remplace la puce pour tous ceux qui la demandent. Facture : 475 millions de dollars !",
+   "stats": [
+    [
+     "475 M$",
+     "COÛT DU REMPLACEMENT",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Intel y a perdu de l'argent, mais surtout compris une chose : on ne cache pas un défaut à ses clients. La confiance coûte plus cher qu'une puce !",
+   "display": "Intel y a perdu de l'argent, mais surtout compris une chose : on ne cache pas un défaut à ses clients. La confiance coûte plus cher qu'une puce !",
+   "stats": []
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pentium_FDIV_bug",
+  "https://www.cs.earlham.edu/~dusko/cs63/fdiv.html",
+  "https://www.nytimes.com/1994/11/24/business/intel-s-pentium-chip-flaw.html"
+ ],
+ "caption": "En 1994, un bug de calcul a coûté 475 millions de dollars à Intel.",
+ "hashtags": [
+  "#trame",
+  "#intel",
+  "#pentium",
+  "#tech",
+  "#histoire"
+ ],
+ "yt_title": "Intel Pentium : le bug qui a coûté 475 millions",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "bleu électrique #6C8CFF",
+  "prompts": [
+   "Un professeur de mathématiques devant un ordinateur beige, un tableau noir couvert de chiffres",
+   "Une puce de processeur gigantesque avec une petite fissure au centre, une loupe",
+   "Un homme qui envoie une lettre, une grande enveloppe, un immeuble de bureaux d'entreprise",
+   "Un ordinateur avec une grande erreur à l'écran, des journaux et un téléviseur autour",
+   "Un guichet de remboursement avec une longue file, un formulaire, un agent qui refuse",
+   "Un grand entrepôt d'ordinateurs avec une barrière rouge devant, un camion à l'arrêt",
+   "Une pile de puces qu'on renvoie, une pile de billets qui s'envole",
+   "Un client qui serre la main à un vendeur, une puce intacte posée sur la table"
+  ]
+ }
+}

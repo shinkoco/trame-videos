@@ -1,0 +1,111 @@
+{
+ "slug": "juicero",
+ "title": "Juicero : 400 $ pour presser un sachet",
+ "accent": "#3DDC97",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "En deux mille seize, une start-up californienne, Juicero, lance une presse à jus connectée à Internet. Prix de départ : six cent quatre-vingt-dix-neuf dollars !",
+   "display": "En 2016, une start-up californienne, Juicero, lance une presse à jus connectée à Internet. Prix de départ : 699 dollars !",
+   "stats": [
+    [
+     "699 $",
+     "LA PRESSE À JUS",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Son fondateur, Doug Evans, promet du jus ultra-frais, pressé à la demande. Des fonds de capital-risque de renom ont déjà investi près de cent vingt millions de dollars.",
+   "display": "Son fondateur, Doug Evans, promet du jus ultra-frais, pressé à la demande. Des fonds de capital-risque de renom ont déjà investi près de 120 millions de dollars.",
+   "stats": [
+    [
+     "≈ 120 M$",
+     "LEVÉS AUPRÈS D'INVESTISSEURS",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Le principe : on insère un sachet de fruits et de légumes hachés, vendu entre cinq et huit dollars, et la machine presse tout.",
+   "display": "Le principe : on insère un sachet de fruits et de légumes hachés, vendu entre 5 et 8 dollars, et la machine presse tout.",
+   "stats": []
+  },
+  {
+   "spoken": "Les ventes sont décevantes. En janvier deux mille dix-sept, le prix de la machine passe à trois cent quatre-vingt-dix-neuf dollars.",
+   "display": "Les ventes sont décevantes. En janvier 2017, le prix de la machine passe à 399 dollars.",
+   "stats": [
+    [
+     "399 $",
+     "PRIX BAISSÉ, JANVIER 2017",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Puis, en avril deux mille dix-sept, un média, Bloomberg, publie une vidéo gênante : on peut presser le sachet à la main, et le jus sort aussi bien, voire plus vite !",
+   "display": "Puis, en avril 2017, un média, Bloomberg, publie une vidéo gênante : on peut presser le sachet à la main, et le jus sort aussi bien, voire plus vite !",
+   "stats": [
+    [
+     "Avril 2017",
+     "LA VIDÉO QUI TUE",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "La machine, pourtant bardée de technologie, devenait un très cher presse-sachet. L'entreprise propose de rembourser les clients et la moquerie envahit Internet.",
+   "display": "La machine, pourtant bardée de technologie, devenait un très cher presse-sachet. L'entreprise propose de rembourser les clients et la moquerie envahit Internet.",
+   "stats": []
+  },
+  {
+   "spoken": "Le premier septembre deux mille dix-sept, Juicero annonce sa fermeture. Moins de deux ans après son lancement.",
+   "display": "Le 1er septembre 2017, Juicero annonce sa fermeture. Moins de 2 ans après son lancement.",
+   "stats": [
+    [
+     "1er sept. 2017",
+     "FERMETURE",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "La leçon : la technologie ne sert à rien si elle n'apporte pas ce qu'une simple main sait déjà faire. Un produit doit résoudre un vrai problème !",
+   "display": "La leçon : la technologie ne sert à rien si elle n'apporte pas ce qu'une simple main sait déjà faire. Un produit doit résoudre un vrai problème !",
+   "stats": []
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Juicero",
+  "https://www.bloomberg.com/news/features/2017-04-19/silicon-valley-s-400-juicer-may-be-feeling-the-squeeze",
+  "https://www.theverge.com/2017/9/1/16244324/juicero-shutting-down"
+ ],
+ "caption": "Juicero : une presse à jus à 400 dollars que les mains faisaient aussi bien.",
+ "hashtags": [
+  "#trame",
+  "#juicero",
+  "#startup",
+  "#business",
+  "#tech"
+ ],
+ "yt_title": "Juicero : la presse à jus à 400 $ que les mains battent",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "vert menthe #3DDC97",
+  "prompts": [
+   "Une presse à jus futuriste au centre d'une cuisine, un petit sachet posé à côté",
+   "Un homme en tenue décontractée qui présente une machine devant un mur de logos d'investisseurs",
+   "Un sachet de légumes inséré dans une machine, du jus qui coule dans un verre",
+   "Une étiquette de prix barrée, un panneau « promo », une machine qui prend la poussière",
+   "Deux mains qui pressent un sachet au-dessus d'un verre, une caméra qui filme",
+   "Une foule de silhouettes qui rient devant un écran, une machine sur une table",
+   "Un cadenas sur la porte d'un bureau de start-up, un carton avec une presse à jus dedans",
+   "Deux mains devant un grand verre de jus, un fond vert très simple"
+  ]
+ }
+}

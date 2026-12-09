@@ -1,0 +1,111 @@
+{
+ "slug": "yahoo-microsoft",
+ "title": "Yahoo : 44,6 milliards refusés, vendu 4,48 milliards",
+ "accent": "#8A3FFC",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "Le premier février deux mille huit, Microsoft propose d'acheter Yahoo pour quarante-quatre milliards six cents millions de dollars !",
+   "display": "Le 1er février 2008, Microsoft propose d'acheter Yahoo pour 44,6 milliards de dollars !",
+   "stats": [
+    [
+     "44,6 Md$",
+     "L'OFFRE DE MICROSOFT",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Trente et un dollars l'action : soixante-deux pour cent de plus que le cours de l'époque. Yahoo est à la peine face à Google, et Microsoft veut y entrer.",
+   "display": "31 $ l'action : 62 % de plus que le cours de l'époque. Yahoo est à la peine face à Google, et Microsoft veut y entrer.",
+   "stats": [
+    [
+     "+62 %",
+     "DE PRIME SUR LE COURS",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Le conseil d'administration de Yahoo répond non. Le onze février, il juge l'offre trop basse. Le patron, Jerry Yang, écrit à ses actionnaires pour les rassurer.",
+   "display": "Le conseil d'administration de Yahoo répond non. Le 11 février, il juge l'offre trop basse. Le patron, Jerry Yang, écrit à ses actionnaires pour les rassurer.",
+   "stats": [
+    [
+     "11 février",
+     "L'OFFRE EST REFUSÉE",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "L'action de Yahoo grimpe à vingt-neuf dollars quatre-vingt-sept, et la prime s'évapore. Yahoo se dit confiant dans son plan de relance.",
+   "display": "L'action de Yahoo grimpe à 29,87 $, et la prime s'évapore. Yahoo se dit confiant dans son plan de relance.",
+   "stats": []
+  },
+  {
+   "spoken": "Microsoft relève son offre d'environ cinq milliards de dollars. Yahoo veut encore davantage.",
+   "display": "Microsoft relève son offre d'environ 5 milliards de dollars. Yahoo veut encore davantage.",
+   "stats": [
+    [
+     "+5 Md$",
+     "OFFRE RELEVÉE",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Steve Ballmer, le patron de Microsoft, jette l'éponge. Il écrit que les conditions demandées par Yahoo n'ont pas de sens pour son entreprise.",
+   "display": "Steve Ballmer, le patron de Microsoft, jette l'éponge. Il écrit que les conditions demandées par Yahoo n'ont pas de sens pour son entreprise.",
+   "stats": []
+  },
+  {
+   "spoken": "Aucun autre acheteur sérieux ne se présente. Yahoo continue seul, tandis que Google prend de plus en plus de place.",
+   "display": "Aucun autre acheteur sérieux ne se présente. Yahoo continue seul, tandis que Google prend de plus en plus de place.",
+   "stats": []
+  },
+  {
+   "spoken": "En deux mille dix-sept, Yahoo vend son activité principale à Verizon pour quatre milliards quatre cent quatre-vingts millions de dollars. Environ dix fois moins que l'offre refusée !",
+   "display": "En 2017, Yahoo vend son activité principale à Verizon pour 4,48 milliards de dollars. Environ 10 fois moins que l'offre refusée !",
+   "stats": [
+    [
+     "4,48 Md$",
+     "LA VENTE À VERIZON, 2017",
+     0.1,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.eweek.com/enterprise-apps/yahoo-spikes-microsoft-buy-offer/",
+  "https://www.computerworld.com/article/1562965/microsoft-abandons-yahoo-acquisition.html",
+  "https://fortune.com/2017/06/13/verizon-closes-yahoo-acquisition/"
+ ],
+ "caption": "Yahoo a refusé 44,6 milliards. Neuf ans plus tard, il s'est vendu environ dix fois moins.",
+ "hashtags": [
+  "#trame",
+  "#yahoo",
+  "#microsoft",
+  "#business",
+  "#tech"
+ ],
+ "yt_title": "Yahoo refuse 44,6 milliards de dollars et le regrette",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "violet #8A3FFC",
+  "prompts": [
+   "Un grand immeuble de verre, une main qui tend une énorme enveloppe, un homme qui hésite derrière un bureau",
+   "Une balance avec un pourcentage qui monte d'un côté et un logo de moteur de recherche de l'autre, ambiance de salle de conseil",
+   "Une salle de conseil, une main levée qui repousse un dossier, des chaises vides autour d'une table",
+   "Une courbe de Bourse qui monte puis s'aplatit, des silhouettes d'actionnaires qui discutent",
+   "Une pile de billets qui s'empile devant un homme qui secoue la tête",
+   "Un homme qui quitte une salle de négociation, une chaise renversée, une enveloppe sur la table",
+   "Un bureau vide au sommet d'un immeuble, une grande porte fermée, une ombre de géant au loin",
+   "Une grande valise pleine de billets qui rétrécit, un petit tas devant un immeuble qui change d'enseigne"
+  ]
+ }
+}

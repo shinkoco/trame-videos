@@ -1,0 +1,104 @@
+{
+ "slug": "myspace",
+ "title": "Myspace : 580 millions à 35",
+ "accent": "#B5179E",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "En deux mille cinq, Myspace est le réseau social le plus en vue d'Internet. En juillet, le groupe de médias News Corp l'achète cinq cent quatre-vingts millions de dollars !",
+   "display": "En 2005, Myspace est le réseau social le plus en vue d'Internet. En juillet, le groupe de médias News Corp l'achète 580 millions de dollars !",
+   "stats": [
+    [
+     "580 M$",
+     "LE PRIX D'ACHAT, 2005",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Sa force : une page personnelle que chacun peut décorer, et surtout la musique. Les groupes y publient leurs morceaux, les fans y viennent par millions.",
+   "display": "Sa force : une page personnelle que chacun peut décorer, et surtout la musique. Les groupes y publient leurs morceaux, les fans y viennent par millions.",
+   "stats": []
+  },
+  {
+   "spoken": "Mais le site devient lent et envahi de publicités. Chacun personnalise sa page à l'excès, et le tout est vite chargé et confus.",
+   "display": "Mais le site devient lent et envahi de publicités. Chacun personnalise sa page à l'excès, et le tout est vite chargé et confus.",
+   "stats": []
+  },
+  {
+   "spoken": "Pendant ce temps, un site plus simple, Facebook, propose un fil d'actualité clair, des pages sobres et un vrai réseau d'amis.",
+   "display": "Pendant ce temps, un site plus simple, Facebook, propose un fil d'actualité clair, des pages sobres et un vrai réseau d'amis.",
+   "stats": []
+  },
+  {
+   "spoken": "En avril deux mille huit, Facebook dépasse Myspace dans le monde. Le fossé se creuse chaque mois.",
+   "display": "En avril 2008, Facebook dépasse Myspace dans le monde. Le fossé se creuse chaque mois.",
+   "stats": [
+    [
+     "Avril 2008",
+     "FACEBOOK PASSE DEVANT",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "News Corp tente de redresser la barre, sans succès. Les utilisateurs partent, les annonceurs aussi.",
+   "display": "News Corp tente de redresser la barre, sans succès. Les utilisateurs partent, les annonceurs aussi.",
+   "stats": []
+  },
+  {
+   "spoken": "En juin deux mille onze, Myspace est revendu environ trente-cinq millions de dollars. Seize fois moins que le prix payé six ans plus tôt !",
+   "display": "En juin 2011, Myspace est revendu environ 35 millions de dollars. Seize fois moins que le prix payé 6 ans plus tôt !",
+   "stats": [
+    [
+     "≈ 35 M$",
+     "LA REVENTE, 2011",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Et en deux mille dix-neuf, la plateforme reconnaît avoir perdu des morceaux de musique mis en ligne il y a plus de dix ans, lors d'un transfert de serveurs. Même un géant du web peut disparaître !",
+   "display": "Et en 2019, la plateforme reconnaît avoir perdu des morceaux de musique mis en ligne il y a plus de 10 ans, lors d'un transfert de serveurs. Même un géant du web peut disparaître !",
+   "stats": [
+    [
+     "2019",
+     "MUSIQUES PERDUES",
+     0.1,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Myspace",
+  "https://www.theguardian.com/technology/2011/jun/29/myspace-sold-specific-media",
+  "https://www.bbc.com/news/technology-47610936"
+ ],
+ "caption": "Myspace : acheté 580 millions, revendu 35 millions six ans plus tard.",
+ "hashtags": [
+  "#trame",
+  "#myspace",
+  "#facebook",
+  "#business",
+  "#tech"
+ ],
+ "yt_title": "Myspace : acheté 580 M$, revendu 35 M$",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "magenta #B5179E",
+  "prompts": [
+   "Une page web très chargée avec des étoiles, des notes de musique, des photos de profil en grille",
+   "Un groupe de musique sur scène, des fans qui lèvent les bras, un écran d'ordinateur derrière eux",
+   "Une page web chargée qui plante, un sablier géant, une pile de bannières publicitaires",
+   "Un fil d'actualité simple et clair sur un téléphone, des silhouettes d'amis reliées par des traits",
+   "Deux courbes qui se croisent, une qui monte en bleu, l'autre qui descend en orange",
+   "Un bureau vide de média, des chaises renversées, un téléphone qui sonne dans le vide",
+   "Un petit tas de billets devant un immense immeuble de verre, un panneau « à vendre »",
+   "Des disques et des cassettes qui s'envolent dans le ciel, un serveur éteint au sol"
+  ]
+ }
+}

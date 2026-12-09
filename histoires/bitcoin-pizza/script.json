@@ -1,0 +1,97 @@
+{
+ "slug": "bitcoin-pizza",
+ "title": "10 000 bitcoins pour deux pizzas",
+ "accent": "#F7931A",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "Le vingt-deux mai deux mille dix, un programmeur américain, Laszlo Hanyecz, poste un message sur un forum : il offre dix mille bitcoins à qui lui livrera deux pizzas !",
+   "display": "Le 22 mai 2010, un programmeur américain, Laszlo Hanyecz, poste un message sur un forum : il offre 10 000 bitcoins à qui lui livrera 2 pizzas !",
+   "stats": [
+    [
+     "10 000 BTC",
+     "POUR 2 PIZZAS",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "À l'époque, le bitcoin n'a pratiquement aucune valeur. C'est une curiosité pour passionnés d'informatique, qu'on obtient en faisant tourner son ordinateur.",
+   "display": "À l'époque, le bitcoin n'a pratiquement aucune valeur. C'est une curiosité pour passionnés d'informatique, qu'on obtient en faisant tourner son ordinateur.",
+   "stats": []
+  },
+  {
+   "spoken": "Quelques jours plus tard, un autre utilisateur, Jeremy Sturdivant, accepte l'offre. Il commande deux pizzas Papa John's pour Hanyecz, à Jacksonville, en Floride.",
+   "display": "Quelques jours plus tard, un autre utilisateur, Jeremy Sturdivant, accepte l'offre. Il commande 2 pizzas Papa John's pour Hanyecz, à Jacksonville, en Floride.",
+   "stats": []
+  },
+  {
+   "spoken": "Les pizzas arrivent, et Hanyecz envoie les dix mille bitcoins. Les pizzas coûtent environ quarante et un dollars, une soirée sans histoire.",
+   "display": "Les pizzas arrivent, et Hanyecz envoie les 10 000 bitcoins. Les pizzas coûtent environ 41 dollars, une soirée sans histoire.",
+   "stats": [
+    [
+     "≈ 41 $",
+     "LE PRIX DES PIZZAS",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "C'est la toute première fois qu'on achète un objet physique avec des bitcoins, et l'événement entre dans l'histoire. Chaque année, le vingt-deux mai devient le « Bitcoin Pizza Day ».",
+   "display": "C'est l'un des premiers achats connus d'un objet physique en bitcoins, et l'événement entre dans l'histoire. Chaque année, le 22 mai devient le « Bitcoin Pizza Day ».",
+   "stats": []
+  },
+  {
+   "spoken": "Puis le bitcoin prend de la valeur, année après année. Les deux pizzas deviennent un symbole : celles qu'on n'aurait jamais dû payer aussi cher !",
+   "display": "Puis le bitcoin prend de la valeur, année après année. Les deux pizzas deviennent un symbole : celles qu'on n'aurait jamais dû payer aussi cher !",
+   "stats": []
+  },
+  {
+   "spoken": "En mai deux mille vingt-cinq, un bitcoin dépasse les cent mille dollars. Les dix mille bitcoins de la pizza valent alors plus d'un milliard de dollars !",
+   "display": "En mai 2025, un bitcoin dépasse les 100 000 dollars. Les 10 000 bitcoins de la pizza valent alors plus d'1 milliard de dollars !",
+   "stats": [
+    [
+     "> 1 Md$",
+     "EN MAI 2025",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Hanyecz a dit qu'il ne regrettait rien. Son achat a donné au bitcoin son premier prix concret, et c'est peut-être ça, sa vraie valeur.",
+   "display": "Hanyecz dit ne pas regretter son achat. Il a donné au bitcoin l'un de ses premiers prix concrets, et c'est peut-être ça, sa vraie valeur.",
+   "stats": []
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bitcoin_Pizza_Day",
+  "https://bitcointalk.org/index.php?topic=137.0",
+  "https://www.coindesk.com/learn/bitcoin-pizza-day-the-story-of-the-10000-btc-pizzas"
+ ],
+ "caption": "Deux pizzas payées 10 000 bitcoins en 2010. Que valent-elles aujourd'hui ?",
+ "hashtags": [
+  "#trame",
+  "#bitcoin",
+  "#pizza",
+  "#crypto",
+  "#histoire"
+ ],
+ "yt_title": "Bitcoin : 10 000 BTC pour 2 pizzas, la vraie histoire",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "orange bitcoin #F7931A",
+  "prompts": [
+   "Une pizza posée sur un clavier d'ordinateur, des pièces dorées qui tombent en pluie",
+   "Un vieux tour d'ordinateur avec un ventilateur lumineux et un petit symbole de pièce sur l'écran",
+   "Un livreur de pizza devant une maison de banlieue américaine, deux boîtes de pizza",
+   "Deux pizzas sur une table, un ordinateur ouvert à côté, un grand sac de pièces dorées",
+   "Un calendrier avec une date entourée, une pizza géante comme une lune dans le ciel",
+   "Une courbe qui monte en escalier jusqu'à une pizza qui flotte au sommet",
+   "Un coffre-fort géant rempli de pièces dorées, une petite pizza posée dessus",
+   "Un homme qui sourit en mangeant une part de pizza devant un ordinateur, un coucher de soleil"
+  ]
+ }
+}

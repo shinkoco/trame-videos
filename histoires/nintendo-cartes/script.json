@@ -1,0 +1,111 @@
+{
+ "slug": "nintendo-cartes",
+ "title": "Nintendo : née en 1889, avec des cartes",
+ "accent": "#E60012",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "Nintendo n'a pas toujours fabriqué des jeux vidéo. Elle est fondée en mille huit cent quatre-vingt-neuf, à Kyoto, au Japon, par Fusajiro Yamauchi !",
+   "display": "Nintendo n'a pas toujours fabriqué des jeux vidéo. Elle est fondée en 1889, à Kyoto, au Japon, par Fusajiro Yamauchi !",
+   "stats": [
+    [
+     "1889",
+     "FONDATION, KYOTO",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Son produit : des cartes à jouer japonaises traditionnelles, les hanafuda, fabriquées à la main. Elles servent à des jeux de société.",
+   "display": "Son produit : des cartes à jouer japonaises traditionnelles, les hanafuda, fabriquées à la main. Elles servent à des jeux de société.",
+   "stats": []
+  },
+  {
+   "spoken": "Pendant des décennies, l'entreprise vit de ses cartes. En mille neuf cent cinquante-neuf, elle obtient même un accord pour imprimer des personnages Disney.",
+   "display": "Pendant des décennies, l'entreprise vit de ses cartes. En 1959, elle obtient même un accord pour imprimer des personnages Disney.",
+   "stats": [
+    [
+     "1959",
+     "LICENCE DISNEY",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "En mille neuf cent soixante-trois, elle prend le nom de Nintendo Co. Le patron, Hiroshi Yamauchi, rêve de grandir. Et il essaie beaucoup de choses.",
+   "display": "En 1963, elle prend le nom de Nintendo Co. Le patron, Hiroshi Yamauchi, rêve de grandir. Et il essaie beaucoup de choses.",
+   "stats": [
+    [
+     "1963",
+     "NINTENDO CO.",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Une compagnie de taxis, du riz instantané, des hôtels. Presque rien ne marche, et l'entreprise est à la peine.",
+   "display": "Une compagnie de taxis, du riz instantané, des hôtels. Presque rien ne marche, et l'entreprise est à la peine.",
+   "stats": []
+  },
+  {
+   "spoken": "Un ingénieur de la maintenance, Gunpei Yokoi, bricole un bras télescopique pour s'amuser. Le patron voit le potentiel et en fait un jouet : l'Ultra Hand, en mille neuf cent soixante-six.",
+   "display": "Un ingénieur de la maintenance, Gunpei Yokoi, bricole un bras télescopique pour s'amuser. Le patron voit le potentiel et en fait un jouet : l'Ultra Hand, en 1966.",
+   "stats": [
+    [
+     "1966",
+     "L'ULTRA HAND",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Le succès est là. Nintendo se tourne alors vers l'électronique, avec des jeux de poche, puis Donkey Kong, en mille neuf cent quatre-vingt-un, et la Famicom, en mille neuf cent quatre-vingt-trois.",
+   "display": "Le succès est là. Nintendo se tourne alors vers l'électronique, avec des jeux de poche, puis Donkey Kong, en 1981, et la Famicom, en 1983.",
+   "stats": [
+    [
+     "1983",
+     "LA FAMICOM",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Une entreprise de cartes à jouer devenue géante du jeu vidéo ! Parfois, pour trouver sa voie, il faut d'abord se tromper de métier.",
+   "display": "Une entreprise de cartes à jouer devenue géante du jeu vidéo ! Parfois, pour trouver sa voie, il faut d'abord se tromper de métier.",
+   "stats": []
+  }
+ ],
+ "sources": [
+  "https://www.nintendo.com/jp/corporate/history/index.html",
+  "https://en.wikipedia.org/wiki/History_of_Nintendo",
+  "https://www.britannica.com/topic/Nintendo-Co-Ltd"
+ ],
+ "caption": "Nintendo a commencé avec des cartes à jouer, en 1889.",
+ "hashtags": [
+  "#trame",
+  "#nintendo",
+  "#histoire",
+  "#jeuvideo",
+  "#business"
+ ],
+ "yt_title": "Nintendo : née en 1889 avec des cartes à jouer",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "rouge #E60012",
+  "prompts": [
+   "Des cartes à jouer japonaises illustrées de fleurs, étalées sur une table basse, une vieille ville de Kyoto",
+   "Un artisan qui peint des cartes à la main dans un atelier en bois",
+   "Une pile de cartes illustrées de personnages de dessin animé, un tampon officiel",
+   "Un grand immeuble d'entreprise avec un panneau lumineux, un homme en costume devant",
+   "Un taxi, un bol de riz, un hôtel, trois petites icônes alignées avec un point d'interrogation",
+   "Un bras télescopique en plastique qui attrape une balle, un ingénieur qui sourit",
+   "Une manette de jeu rétro, un petit personnage de jeu qui saute, une console au centre",
+   "Une carte à jouer qui se transforme en console de jeu, un grand soleil derrière"
+  ]
+ }
+}

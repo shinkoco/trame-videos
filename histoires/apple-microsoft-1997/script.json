@@ -1,0 +1,97 @@
+{
+ "slug": "apple-microsoft-1997",
+ "title": "Apple 1997 : Microsoft la sauve",
+ "accent": "#A3E635",
+ "recolor_orange_to_red": false,
+ "scenes": [
+  {
+   "spoken": "Août mille neuf cent quatre-vingt-dix-sept. Apple est au bord du gouffre, et Steve Jobs, de retour depuis quelques mois, monte sur la scène du salon Macworld, à Boston.",
+   "display": "Août 1997. Apple est au bord du gouffre, et Steve Jobs, de retour depuis quelques mois, monte sur la scène du salon Macworld, à Boston.",
+   "stats": [
+    [
+     "Août 1997",
+     "MACWORLD, BOSTON",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Il annonce un accord avec son plus grand rival : Microsoft ! Bill Gates apparaît en direct sur un écran géant, et la salle le hue.",
+   "display": "Il annonce un accord avec son plus grand rival : Microsoft ! Bill Gates apparaît en direct sur un écran géant, et la salle le hue.",
+   "stats": []
+  },
+  {
+   "spoken": "Microsoft va investir cent cinquante millions de dollars dans Apple, en actions sans droit de vote.",
+   "display": "Microsoft va investir 150 millions de dollars dans Apple, en actions sans droit de vote.",
+   "stats": [
+    [
+     "150 M$",
+     "INVESTIS PAR MICROSOFT",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Microsoft promet aussi de continuer à produire Office pour Mac pendant cinq ans. Et Internet Explorer devient le navigateur par défaut sur les Mac.",
+   "display": "Microsoft promet aussi de continuer à produire Office pour Mac pendant 5 ans. Et Internet Explorer devient le navigateur par défaut sur les Mac.",
+   "stats": [
+    [
+     "5 ans",
+     "D'OFFICE POUR MAC",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "spoken": "Les deux entreprises mettent fin à leurs procès sur les brevets. Apple n'a plus besoin de se battre sur tous les fronts.",
+   "display": "Les deux entreprises mettent fin à leurs procès sur les brevets. Apple n'a plus besoin de se battre sur tous les fronts.",
+   "stats": []
+  },
+  {
+   "spoken": "Pour Apple, ce n'est pas qu'une question d'argent : sans Office, personne ne voudrait d'un Mac au travail. L'annonce rassure les clients, les développeurs et les actionnaires.",
+   "display": "Pour Apple, ce n'est pas qu'une question d'argent : sans Office, personne ne voudrait d'un Mac au travail. L'annonce rassure les clients, les développeurs et les actionnaires.",
+   "stats": []
+  },
+  {
+   "spoken": "Le jour même, le cours de l'action Apple bondit. Jobs a gagné du temps, et il va l'utiliser : l'iMac arrive moins d'un an plus tard.",
+   "display": "Le jour même, le cours de l'action Apple bondit. Jobs a gagné du temps, et il va l'utiliser : l'iMac arrive moins d'un an plus tard.",
+   "stats": []
+  },
+  {
+   "spoken": "Le rival que tout le monde détestait vient de sauver la marque. Parfois, le meilleur allié est celui qu'on déteste le plus !",
+   "display": "Le rival que tout le monde détestait vient de sauver la marque. Parfois, le meilleur allié est celui qu'on déteste le plus !",
+   "stats": []
+  }
+ ],
+ "sources": [
+  "https://www.apple.com/newsroom/1997/08/06Microsoft-and-Apple-Announce-Broad-Collaboration/",
+  "https://www.cnet.com/tech/tech-industry/1997-apple-and-microsoft-bury-the-hatchet/",
+  "https://www.wired.com/2009/08/dayintech-0806/"
+ ],
+ "caption": "1997 : Apple est sauvée par son pire rival, Microsoft.",
+ "hashtags": [
+  "#trame",
+  "#apple",
+  "#microsoft",
+  "#stevejobs",
+  "#business"
+ ],
+ "yt_title": "Apple 1997 : sauvée par Microsoft, son pire rival",
+ "status": "images-a-faire",
+ "midjourney": {
+  "theme": "vert lime #A3E635",
+  "prompts": [
+   "Une grande salle de conférence, une scène avec un orateur seul devant un écran géant, un public qui lève les bras",
+   "Un énorme visage de Bill Gates sur un écran, une foule qui hue, un homme sur scène qui garde le sourire",
+   "Une pile de billets qui tombe du ciel vers une pomme stylisée posée sur une table",
+   "Un logiciel de bureautique, un navigateur, un ordinateur beige sur un bureau, une poignée de main",
+   "Des marteaux de juge qui se brisent, des dossiers de brevets qui s'envolent",
+   "Un ordinateur de bureau et un employé qui travaille, un grand panneau d'acceptation",
+   "Une courbe boursière qui monte d'un coup, un ordinateur coloré translucide au premier plan",
+   "Deux silhouettes qui se serrent la main devant un grand soleil, une pomme au centre"
+  ]
+ }
+}
