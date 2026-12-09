@@ -11,7 +11,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 slug = sys.argv[1]
 S = json.load(open(ROOT / f"histoires/{slug}/script.json"))
 B = ROOT / f"build/{slug}"; B.mkdir(parents=True, exist_ok=True)
-REF = ROOT / "assets/ref/ref9.wav"; RT = (ROOT / "assets/ref/ref9.txt").read_text().strip()
+REF = ROOT / "assets/ref/ref10.wav"; RT = (ROOT / "assets/ref/ref10.txt").read_text().strip()
 
 NUM = set("zéro un une deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize vingt vingts trente quarante cinquante soixante cent cents mille million millions milliard milliards et".split())
 def norm(s):
