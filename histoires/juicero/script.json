@@ -96,16 +96,16 @@
  "yt_title": "Juicero : la presse à jus à 400 $ que les mains battent",
  "status": "images-a-faire",
  "midjourney": {
-  "theme": "vert menthe #3DDC97",
+  "theme": "mint green #3DDC97",
   "prompts": [
-   "Une presse à jus futuriste au centre d'une cuisine, un petit sachet posé à côté",
-   "Un homme en tenue décontractée qui présente une machine devant un mur de logos d'investisseurs",
-   "Un sachet de légumes inséré dans une machine, du jus qui coule dans un verre",
-   "Une étiquette de prix barrée, un panneau « promo », une machine qui prend la poussière",
-   "Deux mains qui pressent un sachet au-dessus d'un verre, une caméra qui filme",
-   "Une foule de silhouettes qui rient devant un écran, une machine sur une table",
-   "Un cadenas sur la porte d'un bureau de start-up, un carton avec une presse à jus dedans",
-   "Deux mains devant un grand verre de jus, un fond vert très simple"
+   "A futuristic juice press in the middle of a kitchen, a small pouch beside it",
+   "A casually dressed man presenting a machine in front of a wall of investor logos",
+   "A vegetable pouch inserted into a machine, juice flowing into a glass",
+   "A crossed-out price tag, a sale sign, a machine gathering dust",
+   "Two hands squeezing a pouch over a glass, a camera filming",
+   "A crowd of silhouettes laughing in front of a screen, a machine on a table",
+   "A padlock on a startup office door, a cardboard box with a juice press inside",
+   "Two hands in front of a big glass of juice, a very simple green background"
   ]
  }
 }

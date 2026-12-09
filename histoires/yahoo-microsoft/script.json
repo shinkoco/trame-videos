@@ -96,16 +96,16 @@
  "yt_title": "Yahoo refuse 44,6 milliards de dollars et le regrette",
  "status": "images-a-faire",
  "midjourney": {
-  "theme": "violet #8A3FFC",
+  "theme": "purple #8A3FFC",
   "prompts": [
-   "Un grand immeuble de verre, une main qui tend une énorme enveloppe, un homme qui hésite derrière un bureau",
-   "Une balance avec un pourcentage qui monte d'un côté et un logo de moteur de recherche de l'autre, ambiance de salle de conseil",
-   "Une salle de conseil, une main levée qui repousse un dossier, des chaises vides autour d'une table",
-   "Une courbe de Bourse qui monte puis s'aplatit, des silhouettes d'actionnaires qui discutent",
-   "Une pile de billets qui s'empile devant un homme qui secoue la tête",
-   "Un homme qui quitte une salle de négociation, une chaise renversée, une enveloppe sur la table",
-   "Un bureau vide au sommet d'un immeuble, une grande porte fermée, une ombre de géant au loin",
-   "Une grande valise pleine de billets qui rétrécit, un petit tas devant un immeuble qui change d'enseigne"
+   "A tall glass skyscraper, a hand holding out a huge envelope, a man hesitating behind a desk",
+   "A scale with a rising percentage on one side and a search engine symbol on the other, boardroom mood",
+   "A boardroom, a raised hand pushing away a folder, empty chairs around a table",
+   "A stock curve rising then flattening, silhouettes of shareholders talking",
+   "A stack of banknotes piling up in front of a man shaking his head",
+   "A man leaving a negotiation room, an overturned chair, an envelope on the table",
+   "An empty office at the top of a skyscraper, a big closed door, a giant's shadow in the distance",
+   "A big suitcase full of cash shrinking, a small pile in front of a building changing its sign"
   ]
  }
 }

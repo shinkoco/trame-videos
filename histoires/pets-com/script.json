@@ -103,16 +103,16 @@
  "yt_title": "Pets.com : de la Bourse à la faillite en 268 jours",
  "status": "images-a-faire",
  "midjourney": {
-  "theme": "orange chaud #FF8A00",
+  "theme": "orange #FF8A00",
   "prompts": [
-   "Une marionnette-chaussette géante devant un stade rempli de spectateurs, des billets qui s'envolent",
-   "Une marionnette-chaussette avec un micro, un chien et un chat qui l'écoutent, un camion de livraison",
-   "Un énorme ballon de marionnette qui flotte au-dessus d'une parade dans une grande avenue de ville",
-   "Une cloche de Bourse, une foule de traders qui applaudissent, un tableau de cours qui monte",
-   "Une pile de billets qui fond comme une bougie, une balance déséquilibrée, des colis qui s'empilent",
-   "Une courbe qui plonge, un homme qui regarde un écran rouge, des feuilles qui tombent",
-   "Un entrepôt qui ferme, des cartons vides, des employés qui sortent avec leurs affaires",
-   "Un calendrier de 268 jours dont les pages s'envolent, une marionnette-chaussette abandonnée sur le sol"
+   "A giant sock puppet in front of a packed stadium, banknotes flying away",
+   "A sock puppet holding a microphone, a dog and a cat listening, a delivery truck",
+   "A huge puppet balloon floating above a parade on a big city avenue",
+   "A stock exchange bell, a cheering crowd of traders, a rising price board",
+   "A stack of banknotes melting like a candle, an unbalanced scale, piled-up parcels",
+   "A plunging curve, a man staring at a red screen, falling leaves",
+   "A closing warehouse, empty boxes, employees leaving with their belongings",
+   "A calendar of 268 days with pages blowing away, an abandoned sock puppet on the ground"
   ]
  }
 }

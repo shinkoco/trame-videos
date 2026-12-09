@@ -91,14 +91,14 @@
  "midjourney": {
   "theme": "magenta #B5179E",
   "prompts": [
-   "Une page web très chargée avec des étoiles, des notes de musique, des photos de profil en grille",
-   "Un groupe de musique sur scène, des fans qui lèvent les bras, un écran d'ordinateur derrière eux",
-   "Une page web chargée qui plante, un sablier géant, une pile de bannières publicitaires",
-   "Un fil d'actualité simple et clair sur un téléphone, des silhouettes d'amis reliées par des traits",
-   "Deux courbes qui se croisent, une qui monte en bleu, l'autre qui descend en orange",
-   "Un bureau vide de média, des chaises renversées, un téléphone qui sonne dans le vide",
-   "Un petit tas de billets devant un immense immeuble de verre, un panneau « à vendre »",
-   "Des disques et des cassettes qui s'envolent dans le ciel, un serveur éteint au sol"
+   "A cluttered web page full of stars, music notes and a grid of profile photos",
+   "A band on stage, fans raising their arms, a computer screen behind them",
+   "A crashing overloaded web page, a giant hourglass, a pile of advertising banners",
+   "A simple clean news feed on a phone, silhouettes of friends linked by lines",
+   "Two curves crossing, one rising in blue, the other falling in orange",
+   "An empty media office, overturned chairs, a phone ringing in the void",
+   "A small pile of banknotes in front of a huge glass building, a for-sale sign",
+   "Records and cassettes flying into the sky, a switched-off server on the ground"
   ]
  }
 }

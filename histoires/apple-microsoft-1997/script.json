@@ -82,16 +82,16 @@
  "yt_title": "Apple 1997 : sauvée par Microsoft, son pire rival",
  "status": "images-a-faire",
  "midjourney": {
-  "theme": "vert lime #A3E635",
+  "theme": "lime green #A3E635",
   "prompts": [
-   "Une grande salle de conférence, une scène avec un orateur seul devant un écran géant, un public qui lève les bras",
-   "Un énorme visage de Bill Gates sur un écran, une foule qui hue, un homme sur scène qui garde le sourire",
-   "Une pile de billets qui tombe du ciel vers une pomme stylisée posée sur une table",
-   "Un logiciel de bureautique, un navigateur, un ordinateur beige sur un bureau, une poignée de main",
-   "Des marteaux de juge qui se brisent, des dossiers de brevets qui s'envolent",
-   "Un ordinateur de bureau et un employé qui travaille, un grand panneau d'acceptation",
-   "Une courbe boursière qui monte d'un coup, un ordinateur coloré translucide au premier plan",
-   "Deux silhouettes qui se serrent la main devant un grand soleil, une pomme au centre"
+   "A large conference hall, a lone speaker on stage in front of a giant screen, an audience raising their arms",
+   "A huge face of a man in a suit on a giant screen, a booing crowd, a man on stage who keeps smiling",
+   "A stack of banknotes falling from the sky toward a stylized apple on a table",
+   "A beige desktop computer on a desk, office software and a web browser, a handshake",
+   "Breaking judge gavels, patent folders flying away",
+   "A desktop computer and an employee at work, a big sign of approval",
+   "A stock curve jumping up suddenly, a colorful translucent computer in the foreground",
+   "Two silhouettes shaking hands in front of a big sun, an apple in the center"
   ]
  }
 }

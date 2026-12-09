@@ -89,16 +89,16 @@
  "yt_title": "Post-it : l'histoire d'une colle ratée devenue géniale",
  "status": "images-a-faire",
  "midjourney": {
-  "theme": "jaune vif #FFE14D",
+  "theme": "bright yellow #FFE14D",
   "prompts": [
-   "Un chimiste en blouse devant une éprouvette, un petit papier qui tient à peine sur un mur",
-   "Un petit carré de papier collé puis décollé plusieurs fois, un laboratoire en arrière-plan",
-   "Un homme qui présente une feuille devant une salle de collègues qui secouent la tête",
-   "Une chorale dans une église, des marque-pages en papier qui tombent d'un livre de chants",
-   "Une ampoule allumée au-dessus d'un homme, un petit carré de papier collé dans un livre ouvert",
-   "Une carte de quatre villes, des petits papiers sur des étagères de magasin, un point d'interrogation",
-   "Une grande boîte d'échantillons gratuits qu'on distribue dans une rue, des mains qui s'en saisissent",
-   "Un bureau couvert de petits papiers colorés, un grand mur de notes qui monte"
+   "A chemist in a lab coat in front of a test tube, a small piece of paper barely sticking to a wall",
+   "A small square of paper stuck and unstuck several times, a laboratory in the background",
+   "A man presenting a sheet to a room of colleagues shaking their heads",
+   "A church choir, paper bookmarks falling from a hymn book",
+   "A lightbulb above a man, a small square of paper stuck in an open book",
+   "A map of four cities, small papers on store shelves, a question mark",
+   "A big box of free samples handed out on a street, hands reaching for them",
+   "An office desk covered in small colorful notes, a tall wall of notes rising"
   ]
  }
 }

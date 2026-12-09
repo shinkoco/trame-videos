@@ -82,16 +82,16 @@
  "yt_title": "Ford Edsel : la voiture qui a coûté 250 millions",
  "status": "images-a-faire",
  "midjourney": {
-  "theme": "corail #FF5A5F",
+  "theme": "coral #FF5A5F",
   "prompts": [
-   "Une voiture rétro recouverte d'un grand drap au centre d'une salle de présentation, un public curieux",
-   "Un panneau publicitaire géant sur une route avec un point d'interrogation, une voiture cachée derrière",
-   "Une usine automobile, un plan de ville avec des centaines de concessions, un immense chantier",
-   "Une voiture rétro avec une grande calandre ovale, un public qui rit",
-   "Un parking de concession plein de voitures invendues, un graphique qui plonge",
-   "Une pile de factures et de voitures empilées, une balance qui penche",
-   "Une chaîne de montage arrêtée, un cadenas sur la porte de l'usine, un panneau « fermé »",
-   "Une vieille voiture isolée sur une route vide au coucher du soleil"
+   "A retro car covered by a big cloth in the middle of a presentation hall, a curious audience",
+   "A giant billboard on a road with a question mark, a car hidden behind it",
+   "A car factory, a city map with hundreds of dealerships, a huge construction site",
+   "A retro car with a big oval grille, an audience laughing",
+   "A dealership lot full of unsold cars, a plunging chart",
+   "A pile of bills and stacked cars, a tilting scale",
+   "A stopped assembly line, a padlock on the factory door, a closed sign",
+   "A lone old car on an empty road at sunset"
   ]
  }
 }

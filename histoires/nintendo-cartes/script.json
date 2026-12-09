@@ -96,16 +96,16 @@
  "yt_title": "Nintendo : née en 1889 avec des cartes à jouer",
  "status": "images-a-faire",
  "midjourney": {
-  "theme": "rouge #E60012",
+  "theme": "red #E60012",
   "prompts": [
-   "Des cartes à jouer japonaises illustrées de fleurs, étalées sur une table basse, une vieille ville de Kyoto",
-   "Un artisan qui peint des cartes à la main dans un atelier en bois",
-   "Une pile de cartes illustrées de personnages de dessin animé, un tampon officiel",
-   "Un grand immeuble d'entreprise avec un panneau lumineux, un homme en costume devant",
-   "Un taxi, un bol de riz, un hôtel, trois petites icônes alignées avec un point d'interrogation",
-   "Un bras télescopique en plastique qui attrape une balle, un ingénieur qui sourit",
-   "Une manette de jeu rétro, un petit personnage de jeu qui saute, une console au centre",
-   "Une carte à jouer qui se transforme en console de jeu, un grand soleil derrière"
+   "Japanese playing cards illustrated with flowers spread on a low table, an old Kyoto street",
+   "A craftsman hand-painting cards in a wooden workshop",
+   "A stack of cards illustrated with cartoon characters, an official stamp",
+   "A big company building with a lit sign, a man in a suit in front",
+   "A taxi, a bowl of rice, a hotel, three small icons in a row with a question mark",
+   "A telescopic plastic arm grabbing a ball, a smiling engineer",
+   "A retro game controller, a small character jumping, a console in the center",
+   "A playing card turning into a game console, a big sun behind it"
   ]
  }
 }

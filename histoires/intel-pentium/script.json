@@ -89,16 +89,16 @@
  "yt_title": "Intel Pentium : le bug qui a coûté 475 millions",
  "status": "images-a-faire",
  "midjourney": {
-  "theme": "bleu électrique #6C8CFF",
+  "theme": "electric blue #6C8CFF",
   "prompts": [
-   "Un professeur de mathématiques devant un ordinateur beige, un tableau noir couvert de chiffres",
-   "Une puce de processeur gigantesque avec une petite fissure au centre, une loupe",
-   "Un homme qui envoie une lettre, une grande enveloppe, un immeuble de bureaux d'entreprise",
-   "Un ordinateur avec une grande erreur à l'écran, des journaux et un téléviseur autour",
-   "Un guichet de remboursement avec une longue file, un formulaire, un agent qui refuse",
-   "Un grand entrepôt d'ordinateurs avec une barrière rouge devant, un camion à l'arrêt",
-   "Une pile de puces qu'on renvoie, une pile de billets qui s'envole",
-   "Un client qui serre la main à un vendeur, une puce intacte posée sur la table"
+   "A math professor in front of a beige computer, a blackboard covered in numbers",
+   "A giant processor chip with a small crack in the center, a magnifying glass",
+   "A man mailing a letter, a big envelope, a corporate office building",
+   "A computer showing a big error on screen, newspapers and a television around it",
+   "A refund counter with a long line, a form, an agent saying no",
+   "A big warehouse of computers with a red barrier in front, a stopped truck",
+   "A stack of chips being sent back, a stack of banknotes flying away",
+   "A customer shaking hands with a salesman, an intact chip on the table"
   ]
  }
 }

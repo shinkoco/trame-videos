@@ -91,14 +91,14 @@
  "midjourney": {
   "theme": "turquoise #2EC4B6",
   "prompts": [
-   "Une bouteille de soda géante au centre de la Place Rouge, deux hommes en costume qui trinquent",
-   "Une bouteille de soda dans un magasin soviétique, une longue file d'attente de clients",
-   "Des caisses de bouteilles de vodka dans un port, un camion de livraison, un panneau de prix",
-   "Une carte de l'Union soviétique avec une grande bouteille de soda, un homme qui signe un contrat",
-   "Une flotte de sous-marins alignés dans un port, une bouteille de soda posée sur le pont",
-   "Un navire de guerre remorqué vers un chantier de ferraille, des cheminées de fonderie",
-   "Un petit navire en forme de bouteille de soda sur une mer calme, un point d'interrogation",
-   "Un homme d'affaires souriant devant un dossier de contrat, une mer bleue et un navire au loin"
+   "A giant soda bottle in the middle of Red Square, two men in suits toasting",
+   "A soda bottle in a Soviet store, a long line of customers",
+   "Crates of vodka bottles in a harbor, a delivery truck, a price sign",
+   "A map of the Soviet Union with a big soda bottle, a man signing a contract",
+   "A fleet of submarines lined up in a port, a soda bottle on the deck",
+   "A warship being towed to a scrapyard, foundry chimneys",
+   "A small ship shaped like a soda bottle on a calm sea, a question mark",
+   "A smiling businessman in front of a contract folder, a blue sea and a ship far away"
   ]
  }
 }

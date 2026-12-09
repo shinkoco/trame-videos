@@ -82,16 +82,16 @@
  "yt_title": "Bitcoin : 10 000 BTC pour 2 pizzas, la vraie histoire",
  "status": "images-a-faire",
  "midjourney": {
-  "theme": "orange bitcoin #F7931A",
+  "theme": "bitcoin orange #F7931A",
   "prompts": [
-   "Une pizza posée sur un clavier d'ordinateur, des pièces dorées qui tombent en pluie",
-   "Un vieux tour d'ordinateur avec un ventilateur lumineux et un petit symbole de pièce sur l'écran",
-   "Un livreur de pizza devant une maison de banlieue américaine, deux boîtes de pizza",
-   "Deux pizzas sur une table, un ordinateur ouvert à côté, un grand sac de pièces dorées",
-   "Un calendrier avec une date entourée, une pizza géante comme une lune dans le ciel",
-   "Une courbe qui monte en escalier jusqu'à une pizza qui flotte au sommet",
-   "Un coffre-fort géant rempli de pièces dorées, une petite pizza posée dessus",
-   "Un homme qui sourit en mangeant une part de pizza devant un ordinateur, un coucher de soleil"
+   "A pizza on a computer keyboard, golden coins falling like rain",
+   "An old computer tower with a glowing fan and a small coin symbol on the screen",
+   "A pizza delivery man in front of an American suburban house, two pizza boxes",
+   "Two pizzas on a table, an open computer beside them, a big bag of golden coins",
+   "A calendar with a circled date, a giant pizza like a moon in the sky",
+   "A curve rising like stairs to a pizza floating at the top",
+   "A giant vault full of golden coins, a small pizza on top",
+   "A smiling man eating a slice of pizza in front of a computer, a sunset"
   ]
  }
 }

@@ -89,16 +89,16 @@
  "yt_title": "Lego : comment la marque a évité la faillite",
  "status": "images-a-faire",
  "midjourney": {
-  "theme": "vert vif #00B140",
+  "theme": "bright green #00B140",
   "prompts": [
-   "Une montagne de briques de jeu colorées qui s'effondre, une courbe rouge qui plonge dans le fond",
-   "Un grand château de briques au sommet d'une colline, un panneau avec un petit trait rouge vers le bas",
-   "Des briques en forme de vêtements, de robots, de fusées, un grand désordre de produits sur une table",
-   "Une boîte de jouets ouverte, une calculatrice, un homme qui compare un prix et un coût avec un air inquiet",
-   "Un grand coffre rempli de pièces avec un gros trou, une chaîne attachée à une brique",
-   "Un jeune homme en costume qui entre dans une usine de jouets, une ombre de famille derrière une porte",
-   "Une grande brique de jeu au centre d'une table, des parcs d'attractions miniatures qu'on emballe",
-   "Un grand mur de briques qui monte, un coffre plein, une silhouette de jeune patron en haut de l'escalier"
+   "A mountain of colorful toy bricks collapsing, a red curve plunging into the abyss",
+   "A big brick castle on a hilltop, a sign with a small red line pointing down",
+   "Bricks shaped like clothes, robots and rockets, a messy table full of products",
+   "An open toy box, a calculator, a worried man comparing a price and a cost",
+   "A big chest full of pieces with a large hole, a chain attached to a brick",
+   "A young man in a suit entering a toy factory, a family shadow behind a door",
+   "A single big brick at the center of a table, miniature amusement parks being packed away",
+   "A tall wall of bricks rising, a full chest, a young boss silhouette at the top of the stairs"
   ]
  }
 }
