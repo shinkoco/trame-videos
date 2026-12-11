@@ -23,7 +23,8 @@ def recolor(im):
     hsv[...,1]=np.clip(hsv[...,1]+(255-hsv[...,1])*0.12*w,0,255)
     return Image.fromarray(hsv.astype(np.uint8),"HSV").convert("RGB")
 _lg=Image.open(ROOT/"assets/logo_blanc.png").convert("RGBA"); LOGO=_lg.resize((230,int(_lg.height*230/_lg.width)),Image.LANCZOS)
-sys.path.insert(0,str(ROOT/"tools")); import end_screen
+sys.path.insert(0,str(ROOT/"tools")); import end_screen, stat_anim
+STAT_STYLE=os.environ.get('STAT_STYLE','')
 def IMG(k):
     for e in ("png","jpg","jpeg","PNG","JPG","JPEG","webp"):
         p=ROOT/f"histoires/{SLUG}/images/{k}.{e}"
@@ -115,7 +116,7 @@ stats=[]
 for k,(_,_,sl) in enumerate(SCENES):
     dur=bounds[k+1]-bounds[k]
     for big,small,a,b in sl:
-        stats.append((bounds[k]+dur*a,bounds[k]+dur*b,stat_layer(big,small)))
+        stats.append((bounds[k]+dur*a,bounds[k]+dur*b,(big,small) if STAT_STYLE else stat_layer(big,small)))
 # ---- images / ken burns
 imgs=[]
 Z0,Z1=1.06,1.26
@@ -167,6 +168,8 @@ def render(path,start=0,end=None,fps=FPS):
         for s0,s1,lay in stats:
             if s0<=t<s1:
                 fi=min(1,(t-s0)/0.35); fo=min(1,(s1-t)/0.25) if s1<TOTAL-0.1 else 1
+                if STAT_STYLE:
+                    big,small=lay; lay2=stat_anim.layer(STAT_STYLE,big,small,t-s0,mont,ORANGE,NAVY,CREAM); fi2=min(1,(t-s0)/0.3); lay=lay2
                 al=max(0,min(fi,fo)); L=lay.copy(); L.putalpha(L.getchannel("A").point(lambda v:int(v*al)))
                 yoff=int((1-fi)*30); fr.alpha_composite(L,(80,260+yoff))
         # caption
