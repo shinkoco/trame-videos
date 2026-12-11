@@ -24,7 +24,7 @@ def recolor(im):
     return Image.fromarray(hsv.astype(np.uint8),"HSV").convert("RGB")
 _lg=Image.open(ROOT/"assets/logo_blanc.png").convert("RGBA"); LOGO=_lg.resize((230,int(_lg.height*230/_lg.width)),Image.LANCZOS)
 sys.path.insert(0,str(ROOT/"tools")); import end_screen, stat_anim
-STAT_STYLE=os.environ.get('STAT_STYLE','A')
+STAT_STYLE=os.environ.get('STAT_STYLE','auto')
 def IMG(k):
     for e in ("png","jpg","jpeg","PNG","JPG","JPEG","webp"):
         p=ROOT/f"histoires/{SLUG}/images/{k}.{e}"
@@ -112,12 +112,16 @@ def stat_layer(big,small):
     for ch in small:
         d.text((x,h-34-30),ch,font=fs,fill=NAVY); x+=fs.getlength(ch)+2
     return img
+DOWN=("FAILLITE","PERD","PERTE","PERDU","FERMETURE","ÉCHEC","FIN ","DÉFICIT","DETTE")
+def auto_trend(small): return "down" if any(w in small.upper() for w in DOWN) else "up"
+def auto_style(big):
+    return "E" if ("%" in big or re.fullmatch(r"\d{4}",big.strip()) or re.fullmatch(r"\d{1,2}",big.strip())) else "D"
 stats=[]
 for k,(_,_,sl) in enumerate(SCENES):
     dur=bounds[k+1]-bounds[k]
     for sl_i in sl:
         big,small,a,b=sl_i[:4]
-        stats.append((bounds[k]+dur*a,bounds[k]+dur*b,((big,small,(sl_i[4] if len(sl_i)>4 else 'up')) if STAT_STYLE else stat_layer(big,small))))
+        stats.append((bounds[k]+dur*a,bounds[k]+dur*b,((big,small,(sl_i[4] if len(sl_i)>4 else auto_trend(small)),(sl_i[5] if len(sl_i)>5 else auto_style(big))) if STAT_STYLE else stat_layer(big,small))))
 # ---- images / ken burns
 imgs=[]
 Z0,Z1=1.06,1.26
@@ -170,7 +174,7 @@ def render(path,start=0,end=None,fps=FPS):
             if s0<=t<s1:
                 fi=min(1,(t-s0)/0.35); fo=min(1,(s1-t)/0.25) if s1<TOTAL-0.1 else 1
                 if STAT_STYLE:
-                    big,small,tr=lay; lay2=stat_anim.layer(STAT_STYLE,big,small,t-s0,mont,ORANGE,NAVY,CREAM,trend=tr); fi2=min(1,(t-s0)/0.3); lay=lay2
+                    big,small,tr,stl=lay; lay2=stat_anim.layer(stl if STAT_STYLE=='auto' else STAT_STYLE,big,small,t-s0,mont,ORANGE,NAVY,CREAM,trend=tr); fi2=min(1,(t-s0)/0.3); lay=lay2
                 al=max(0,min(fi,fo)); L=lay.copy(); L.putalpha(L.getchannel("A").point(lambda v:int(v*al)))
                 yoff=int((1-fi)*30); fr.alpha_composite(L,(80,260+yoff))
         # caption
