@@ -24,7 +24,7 @@ def recolor(im):
     return Image.fromarray(hsv.astype(np.uint8),"HSV").convert("RGB")
 _lg=Image.open(ROOT/"assets/logo_blanc.png").convert("RGBA"); LOGO=_lg.resize((230,int(_lg.height*230/_lg.width)),Image.LANCZOS)
 sys.path.insert(0,str(ROOT/"tools")); import end_screen, stat_anim
-STAT_STYLE=os.environ.get('STAT_STYLE','')
+STAT_STYLE=os.environ.get('STAT_STYLE','A')
 def IMG(k):
     for e in ("png","jpg","jpeg","PNG","JPG","JPEG","webp"):
         p=ROOT/f"histoires/{SLUG}/images/{k}.{e}"
