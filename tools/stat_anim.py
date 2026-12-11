@@ -18,7 +18,8 @@ def _text(big,t,dur):
     start=final-25 if (1900<=final<=2100 and not suf.strip() and not pre.strip()) else 0
     v=start+(final-start)*_ease(t/dur)
     return pre+_fmt(v,num)+suf
-def layer(style,big,small,t,mont,accent,navy,cream,dur=0.9):
+def layer(style,big,small,t,mont,accent,navy,cream,dur=0.9,trend='up'):
+    if style in 'DEF': return _extra(style,big,small,t,mont,accent,navy,cream,dur,trend)
     fb=mont(150,800); fs=mont(34,700)
     wb=fb.getlength(big); ws=fs.getlength(small)+len(small)*2
     w=int(max(wb,ws)+64); extra=30 if style=="B" else 0
@@ -46,4 +47,48 @@ def layer(style,big,small,t,mont,accent,navy,cream,dur=0.9):
     if style=="B":
         p=_ease(t/1.2); bw=w-64
         d.rectangle((32,h-26,32+bw,h-16),fill=navy+(90,)); d.rectangle((32,h-26,32+int(bw*p),h-16),fill=cream)
+    return img
+
+import math
+def _spark(trend,n=24):
+    pts=[]
+    for i in range(n):
+        x=i/(n-1); w=0.07*math.sin(i*1.9)+0.04*math.sin(i*4.3)
+        y=(0.12+0.78*x**1.4+w) if trend=="up" else (0.88-0.78*x**1.4+w)
+        pts.append((x,min(max(y,0.03),0.97)))
+    return pts
+def _extra(style,big,small,t,mont,accent,navy,cream,dur,trend):
+    fb=mont(150,800); fs=mont(34,700)
+    wb=fb.getlength(big); ws=fs.getlength(small)+len(small)*2
+    w=int(max(wb,ws)+64); extra={"D":120,"E":0,"F":0}[style]
+    if style=="E": w+=170
+    h=150+36+34+40+extra
+    img=Image.new("RGBA",(w,h),accent+(255,)); d=ImageDraw.Draw(img)
+    txt=_text(big,t,dur) if style!="F" else big
+    d.text((32,18),txt,font=fb,fill=cream)
+    x=32
+    for ch in small:
+        d.text((x,150+36+40-34+0-6+0 if False else h-extra-34-30),ch,font=fs,fill=navy); x+=fs.getlength(ch)+2
+    if style=="D":
+        p=_ease(t/1.3); pts=_spark(trend); top=h-extra+4; hh=extra-26; ww=w-64
+        n=len(pts); upto=p*(n-1); xy=[]
+        for i,(px,py) in enumerate(pts):
+            if i<=upto: xy.append((32+px*ww,top+(1-py)*hh))
+            elif i-1<upto:
+                f=upto-(i-1); qx,qy=pts[i-1]; xy.append((32+(qx+(px-qx)*f)*ww,top+(1-(qy+(py-qy)*f))*hh))
+        if len(xy)>1: d.line(xy,fill=cream,width=7,joint="curve")
+        if xy: ex,ey=xy[-1]; d.ellipse((ex-11,ey-11,ex+11,ey+11),fill=navy)
+    if style=="E":
+        cx,cy,r=w-32-70,h//2,62; p=_ease(t/1.2)
+        d.ellipse((cx-r,cy-r,cx+r,cy+r),outline=navy+(110,),width=14)
+        d.arc((cx-r,cy-r,cx+r,cy+r),-90,-90+360*p,fill=cream,width=14)
+    if style=="F":
+        a=_ease(t/0.28); sc=1.0+0.28*(1-_ease(t/0.35))
+        if sc>1.001:
+            big_=img.resize((int(w*sc),int(h*sc)),Image.LANCZOS); can=Image.new("RGBA",(w,h),(0,0,0,0))
+            can.alpha_composite(big_.crop(((big_.width-w)//2,(big_.height-h)//2,(big_.width-w)//2+w,(big_.height-h)//2+h)))
+            img=can
+        flash=max(0,1-t/0.25)
+        if flash>0:
+            wh=Image.new("RGBA",(w,h),(255,255,255,int(90*flash))); img=Image.alpha_composite(img,wh)
     return img
