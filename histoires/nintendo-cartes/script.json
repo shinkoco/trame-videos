@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "Nintendo n'a pas toujours fabriqué des jeux vidéo. Elle est fondée en mille huit cent quatre-vingt-neuf, à Kyoto, au Japon, par Fusajiro Yamauchi !",
-   "display": "Nintendo n'a pas toujours fabriqué des jeux vidéo. Elle est fondée en 1889, à Kyoto, au Japon, par Fusajiro Yamauchi !",
+   "spoken": "Avant les jeux vidéo, Nintendo vendait des cartes à jouer. Depuis mille huit cent quatre-vingt-neuf ! Nintendo n'a pas toujours fabriqué des jeux vidéo. Elle est fondée en mille huit cent quatre-vingt-neuf, à Kyoto, au Japon, par Fusajiro Yamauchi !",
+   "display": "Avant les jeux vidéo, Nintendo vendait des cartes à jouer. Depuis 1889 ! Nintendo n'a pas toujours fabriqué des jeux vidéo. Elle est fondée en 1889, à Kyoto, au Japon, par Fusajiro Yamauchi !",
    "stats": [
     [
      "1889",
@@ -107,5 +107,6 @@
    "A retro game controller, a small character jumping, a console in the center",
    "A playing card turning into a game console, a big sun behind it"
   ]
- }
+ },
+ "hook_v2": true
 }

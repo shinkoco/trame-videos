@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "Octobre mille neuf cent quatre-vingt-quatorze. Un professeur de mathématiques, Thomas Nicely, calcule des nombres premiers avec son nouvel ordinateur Pentium. Ses résultats sont faux.",
-   "display": "Octobre 1994. Un professeur de mathématiques, Thomas Nicely, calcule des nombres premiers avec son nouvel ordinateur Pentium. Ses résultats sont faux.",
+   "spoken": "Un professeur a trouvé un bug dans la puce d'Intel. Ça a coûté quatre cent soixante-quinze millions de dollars ! Octobre mille neuf cent quatre-vingt-quatorze. Un professeur de mathématiques, Thomas Nicely, calcule des nombres premiers avec son nouvel ordinateur Pentium. Ses résultats sont faux.",
+   "display": "Un professeur a trouvé un bug dans la puce d'Intel. Ça a coûté 475 millions de dollars ! Octobre 1994. Un professeur de mathématiques, Thomas Nicely, calcule des nombres premiers avec son nouvel ordinateur Pentium. Ses résultats sont faux.",
    "stats": [
     [
      "Oct. 1994",
@@ -100,5 +100,6 @@
    "A stack of chips being sent back, a stack of banknotes flying away",
    "A customer shaking hands with a salesman, an intact chip on the table"
   ]
- }
+ },
+ "hook_v2": true
 }

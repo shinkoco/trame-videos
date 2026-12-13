@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "En mille neuf cent quatre-vingt-deux, le film E.T. cartonne. Atari, le roi des consoles, veut en faire un jeu pour Noël.",
-   "display": "En 1982, le film E.T. cartonne. Atari veut en faire un jeu pour Noël.",
+   "spoken": "Un seul programmeur, cinq semaines pour créer un jeu. Résultat : l'un des plus gros échecs du jeu vidéo ! En mille neuf cent quatre-vingt-deux, le film E.T. cartonne. Atari, le roi des consoles, veut en faire un jeu pour Noël.",
+   "display": "1 seul programmeur, 5 semaines pour créer un jeu. Résultat : l'un des plus gros échecs du jeu vidéo ! En 1982, le film E.T. cartonne. Atari veut en faire un jeu pour Noël.",
    "stats": [
     [
      "1982",
@@ -108,5 +108,6 @@
    "Trucks dumping cartridges into a desert landfill, a bulldozer covering them with sand",
    "Explorers digging in the desert at sunrise, a cartridge held up in the sand"
   ]
- }
+ },
+ "hook_v2": true
 }

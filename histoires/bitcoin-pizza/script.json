@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "Le vingt-deux mai deux mille dix, un programmeur américain, Laszlo Hanyecz, poste un message sur un forum : il offre dix mille bitcoins à qui lui livrera deux pizzas !",
-   "display": "Le 22 mai 2010, un programmeur américain, Laszlo Hanyecz, poste un message sur un forum : il offre 10 000 bitcoins à qui lui livrera 2 pizzas !",
+   "spoken": "Deux pizzas payées dix mille bitcoins. Aujourd'hui, ça vaut une fortune ! Le vingt-deux mai deux mille dix, un programmeur américain, Laszlo Hanyecz, poste un message sur un forum : il offre dix mille bitcoins à qui lui livrera deux pizzas !",
+   "display": "2 pizzas payées 10 000 bitcoins. Aujourd'hui, ça vaut une fortune ! Le 22 mai 2010, un programmeur américain, Laszlo Hanyecz, poste un message sur un forum : il offre 10 000 bitcoins à qui lui livrera 2 pizzas !",
    "stats": [
     [
      "10 000 BTC",
@@ -93,5 +93,6 @@
    "A giant vault full of golden coins, a small pizza on top",
    "A smiling man eating a slice of pizza in front of a computer, a sunset"
   ]
- }
+ },
+ "hook_v2": true
 }

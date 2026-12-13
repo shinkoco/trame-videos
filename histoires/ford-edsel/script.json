@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "Le quatre septembre mille neuf cent cinquante-sept, Ford lance une toute nouvelle marque : Edsel, du nom du fils d'Henry Ford. Une campagne de pub géante la précède.",
-   "display": "Le 4 septembre 1957, Ford lance une toute nouvelle marque : Edsel, du nom du fils d'Henry Ford. Une campagne de pub géante la précède.",
+   "spoken": "Ford a dépensé des années et des millions pour une voiture que personne n'a voulue ! Le quatre septembre mille neuf cent cinquante-sept, Ford lance une toute nouvelle marque : Edsel, du nom du fils d'Henry Ford. Une campagne de pub géante la précède.",
+   "display": "Ford a dépensé des années et des millions pour une voiture que personne n'a voulue ! Le 4 septembre 1957, Ford lance une toute nouvelle marque : Edsel, du nom du fils d'Henry Ford. Une campagne de pub géante la précède.",
    "stats": [
     [
      "4 sept. 1957",
@@ -93,5 +93,6 @@
    "A stopped assembly line, a padlock on the factory door, a closed sign",
    "A lone old car on an empty road at sunset"
   ]
- }
+ },
+ "hook_v2": true
 }

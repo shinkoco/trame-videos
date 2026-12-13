@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "Janvier deux mille : un site pour animaux de compagnie dépense un million deux cent mille dollars pour une seule publicité au Super Bowl !",
-   "display": "Janvier 2000 : un site pour animaux dépense 1,2 million de dollars pour une seule pub au Super Bowl !",
+   "spoken": "Plus d'un million de dollars pour une pub, avec une marionnette-chaussette. Neuf mois plus tard, c'était fini ! Janvier deux mille : un site pour animaux de compagnie dépense un million deux cent mille dollars pour une seule publicité au Super Bowl !",
+   "display": "Plus d'1 million de dollars pour une pub, avec une marionnette-chaussette. 9 mois plus tard, c'était fini ! Janvier 2000 : un site pour animaux dépense 1,2 million de dollars pour une seule pub au Super Bowl !",
    "stats": [
     [
      "1,2 M$",
@@ -114,5 +114,6 @@
    "A closing warehouse, empty boxes, employees leaving with their belongings",
    "A calendar of 268 days with pages blowing away, an abandoned sock puppet on the ground"
   ]
- }
+ },
+ "hook_v2": true
 }

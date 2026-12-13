@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "En mille neuf cent cinquante-neuf, Nixon et Khrouchtchev goûtent du Pepsi à Moscou, et le patron de Pepsi, Donald Kendall, voit une occasion en or.",
-   "display": "En 1959, Nixon et Khrouchtchev goûtent du Pepsi à Moscou, et le patron de Pepsi, Donald Kendall, voit une occasion en or.",
+   "spoken": "Un jour, l'Union soviétique a payé Pepsi avec des sous-marins et des navires de guerre ! En mille neuf cent cinquante-neuf, Nixon et Khrouchtchev goûtent du Pepsi à Moscou, et le patron de Pepsi, Donald Kendall, voit une occasion en or.",
+   "display": "Un jour, l'Union soviétique a payé Pepsi avec des sous-marins et des navires de guerre ! En 1959, Nixon et Khrouchtchev goûtent du Pepsi à Moscou, et le patron de Pepsi, Donald Kendall, voit une occasion en or.",
    "stats": [
     [
      "1959",
@@ -100,5 +100,6 @@
    "A small ship shaped like a soda bottle on a calm sea, a question mark",
    "A smiling businessman in front of a contract folder, a blue sea and a ship far away"
   ]
- }
+ },
+ "hook_v2": true
 }

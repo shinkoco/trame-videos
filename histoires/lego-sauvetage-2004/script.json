@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "En deux mille trois, Lego perd près d'un quart de son chiffre d'affaires : un milliard six cents millions de couronnes danoises de perte d'exploitation, pour six milliards huit cents millions de ventes.",
-   "display": "En 2003, Lego perd près d'un quart de son chiffre d'affaires : 1,6 milliard de couronnes danoises de perte d'exploitation, pour 6,8 milliards de ventes.",
+   "spoken": "En deux mille quatre, Lego a failli disparaître. Pourtant, tout le monde connaissait la marque ! En deux mille trois, Lego perd près d'un quart de son chiffre d'affaires : un milliard six cents millions de couronnes danoises de perte d'exploitation, pour six milliards huit cents millions de ventes.",
+   "display": "En 2004, Lego a failli disparaître. Pourtant, tout le monde connaissait la marque ! En 2003, Lego perd près d'un quart de son chiffre d'affaires : 1,6 milliard de couronnes danoises de perte d'exploitation, pour 6,8 milliards de ventes.",
    "stats": [
     [
      "1,6 Md DKK",
@@ -100,5 +100,6 @@
    "A single big brick at the center of a table, miniature amusement parks being packed away",
    "A tall wall of bricks rising, a full chest, a young boss silhouette at the top of the stairs"
   ]
- }
+ },
+ "hook_v2": true
 }

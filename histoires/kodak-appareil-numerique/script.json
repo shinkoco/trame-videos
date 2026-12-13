@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "En mille neuf cent soixante-quinze, un jeune ingénieur de Kodak invente l'appareil photo numérique. Il a vingt-quatre ans !",
-   "display": "En 1975, un jeune ingénieur de Kodak invente l'appareil photo numérique. Il a 24 ans.",
+   "spoken": "Un ingénieur de Kodak invente l'appareil photo numérique. Son entreprise va le payer très cher ! En mille neuf cent soixante-quinze, un jeune ingénieur de Kodak invente l'appareil photo numérique. Il a vingt-quatre ans !",
+   "display": "Un ingénieur de Kodak invente l'appareil photo numérique. Son entreprise va le payer très cher ! En 1975, un jeune ingénieur de Kodak invente l'appareil photo numérique. Il a 24 ans.",
    "stats": [
     [
      "1975",
@@ -107,5 +107,6 @@
    "A pile of gold coins coming out of a patent paper, a court gavel",
    "A shuttered factory with empty film shelves, a lone camera on the ground"
   ]
- }
+ },
+ "hook_v2": true
 }

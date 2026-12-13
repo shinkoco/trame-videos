@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "En deux mille seize, une start-up californienne, Juicero, lance une presse à jus connectée à Internet. Prix de départ : six cent quatre-vingt-dix-neuf dollars !",
-   "display": "En 2016, une start-up californienne, Juicero, lance une presse à jus connectée à Internet. Prix de départ : 699 dollars !",
+   "spoken": "Une presse à jus à près de sept cents dollars. Et on pouvait presser le sachet à la main ! En deux mille seize, une start-up californienne, Juicero, lance une presse à jus connectée à Internet. Prix de départ : six cent quatre-vingt-dix-neuf dollars !",
+   "display": "Une presse à jus à près de 700 dollars. Et on pouvait presser le sachet à la main ! En 2016, une start-up californienne, Juicero, lance une presse à jus connectée à Internet. Prix de départ : 699 dollars !",
    "stats": [
     [
      "699 $",
@@ -107,5 +107,6 @@
    "A padlock on a startup office door, a cardboard box with a juice press inside",
    "Two hands in front of a big glass of juice, a very simple green background"
   ]
- }
+ },
+ "hook_v2": true
 }

@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "En mille neuf cent quatre-vingt-cinq, Coca-Cola prend un risque énorme : changer sa recette pour la première fois depuis quatre-vingt-dix-neuf ans.",
-   "display": "En 1985, Coca-Cola change sa recette pour la première fois en 99 ans.",
+   "spoken": "Coca-Cola a retiré son propre Coca des rayons pendant soixante-dix-neuf jours. Pourquoi ? En mille neuf cent quatre-vingt-cinq, Coca-Cola prend un risque énorme : changer sa recette pour la première fois depuis quatre-vingt-dix-neuf ans.",
+   "display": "Coca-Cola a retiré son propre Coca des rayons pendant 79 jours. Pourquoi ? En 1985, Coca-Cola change sa recette pour la première fois en 99 ans.",
    "stats": [
     [
      "99 ans",
@@ -113,5 +113,6 @@
    "A scale with a tongue on one side and a heart on the other, the heart is heavier",
    "The old classic bottle returning triumphantly on a pedestal, crowd cheering, confetti"
   ]
- }
+ },
+ "hook_v2": true
 }

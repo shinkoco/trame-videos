@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "En deux mille cinq, Myspace est le réseau social le plus en vue d'Internet. En juillet, le groupe de médias News Corp l'achète cinq cent quatre-vingts millions de dollars !",
-   "display": "En 2005, Myspace est le réseau social le plus en vue d'Internet. En juillet, le groupe de médias News Corp l'achète 580 millions de dollars !",
+   "spoken": "Un réseau social acheté plus d'un demi-milliard de dollars, puis revendu pour presque rien ! En deux mille cinq, Myspace est le réseau social le plus en vue d'Internet. En juillet, le groupe de médias News Corp l'achète cinq cent quatre-vingts millions de dollars !",
+   "display": "Un réseau social acheté plus d'un demi-milliard de dollars, puis revendu pour presque rien ! En 2005, Myspace est le réseau social le plus en vue d'Internet. En juillet, le groupe de médias News Corp l'achète 580 millions de dollars !",
    "stats": [
     [
      "580 M$",
@@ -100,5 +100,6 @@
    "A small pile of banknotes in front of a huge glass building, a for-sale sign",
    "Records and cassettes flying into the sky, a switched-off server on the ground"
   ]
- }
+ },
+ "hook_v2": true
 }

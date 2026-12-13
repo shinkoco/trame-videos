@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "Août mille neuf cent quatre-vingt-dix-sept. Apple est au bord du gouffre, et Steve Jobs, de retour depuis quelques mois, monte sur la scène du salon Macworld, à Boston.",
-   "display": "Août 1997. Apple est au bord du gouffre, et Steve Jobs, de retour depuis quelques mois, monte sur la scène du salon Macworld, à Boston.",
+   "spoken": "En mille neuf cent quatre-vingt-dix-sept, Apple a été sauvée par son pire ennemi ! Août mille neuf cent quatre-vingt-dix-sept. Apple est au bord du gouffre, et Steve Jobs, de retour depuis quelques mois, monte sur la scène du salon Macworld, à Boston.",
+   "display": "En 1997, Apple a été sauvée par son pire ennemi ! Août 1997. Apple est au bord du gouffre, et Steve Jobs, de retour depuis quelques mois, monte sur la scène du salon Macworld, à Boston.",
    "stats": [
     [
      "Août 1997",
@@ -93,5 +93,6 @@
    "A stock curve jumping up suddenly, a colorful translucent computer in the foreground",
    "Two silhouettes shaking hands in front of a big sun, an apple in the center"
   ]
- }
+ },
+ "hook_v2": true
 }

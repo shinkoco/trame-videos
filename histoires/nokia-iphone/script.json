@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "En deux mille sept, Nokia domine le marché des téléphones intelligents, avec près de la moitié des ventes dans le monde.",
-   "display": "En 2007, Nokia domine le marché des smartphones, avec près de la moitié des ventes.",
+   "spoken": "Nokia vendait presque un smartphone sur deux dans le monde. Six ans plus tard, il vendait sa branche téléphones ! En deux mille sept, Nokia domine le marché des téléphones intelligents, avec près de la moitié des ventes dans le monde.",
+   "display": "Nokia vendait presque 1 smartphone sur 2 dans le monde. 6 ans plus tard, il vendait sa branche téléphones ! En 2007, Nokia domine le marché des smartphones, avec près de la moitié des ventes.",
    "stats": [
     [
      "≈ 50 %",
@@ -100,5 +100,6 @@
    "Two logos on a signpost at a crossroads, a man choosing one path",
    "A big handshake over a pile of banknotes, a phone factory being transferred"
   ]
- }
+ },
+ "hook_v2": true
 }

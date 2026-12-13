@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "En mille neuf cent soixante-huit, un chimiste du groupe 3M, Spencer Silver, cherche une colle ultra-forte. Il en fabrique une… très faible.",
-   "display": "En 1968, un chimiste du groupe 3M, Spencer Silver, cherche une colle ultra-forte. Il en fabrique une… très faible.",
+   "spoken": "Le Post-it est né d'une colle ratée, que personne ne voulait ! En mille neuf cent soixante-huit, un chimiste du groupe 3M, Spencer Silver, cherche une colle ultra-forte. Il en fabrique une… très faible.",
+   "display": "Le Post-it est né d'une colle ratée, que personne ne voulait ! En 1968, un chimiste du groupe 3M, Spencer Silver, cherche une colle ultra-forte. Il en fabrique une… très faible.",
    "stats": [
     [
      "1968",
@@ -100,5 +100,6 @@
    "A big box of free samples handed out on a street, hands reaching for them",
    "An office desk covered in small colorful notes, a tall wall of notes rising"
   ]
- }
+ },
+ "hook_v2": true
 }

@@ -5,8 +5,8 @@
  "recolor_orange_to_red": false,
  "scenes": [
   {
-   "spoken": "Le premier février deux mille huit, Microsoft propose d'acheter Yahoo pour quarante-quatre milliards six cents millions de dollars !",
-   "display": "Le 1er février 2008, Microsoft propose d'acheter Yahoo pour 44,6 milliards de dollars !",
+   "spoken": "Yahoo a refusé quarante-quatre milliards de dollars. Il l'a regretté ! Le premier février deux mille huit, Microsoft propose d'acheter Yahoo pour quarante-quatre milliards six cents millions de dollars !",
+   "display": "Yahoo a refusé 44 milliards de dollars. Il l'a regretté ! Le 1er février 2008, Microsoft propose d'acheter Yahoo pour 44,6 milliards de dollars !",
    "stats": [
     [
      "44,6 Md$",
@@ -107,5 +107,6 @@
    "An empty office at the top of a skyscraper, a big closed door, a giant's shadow in the distance",
    "A big suitcase full of cash shrinking, a small pile in front of a building changing its sign"
   ]
- }
+ },
+ "hook_v2": true
 }
