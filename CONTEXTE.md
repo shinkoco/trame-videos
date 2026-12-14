@@ -92,3 +92,13 @@ Titres YouTube : voir `yt_title` dans chaque `script.json`. Mathieu peut ajouter
 - **Ne jamais toucher aux autres chaînes** : TELLR, Partners in Vice (PIV), REPLIK, LOOPR (@drmetrix), RUSH, Kess Quiz, ni à leurs comptes Zernio/Buffer ni à leurs dépôts. Le compte @drmetrix sert à un autre projet (TikTok Shop high-tech, autre conversation).
 - Zéro dépense. Idée « chaîne de réaction avec visage cloné » écartée (coûts, droits, effet artificiel).
 - Hors TRAME : un projet TikTok Shop high-tech sans visage est mené dans une autre conversation.
+
+
+## 10. MISE À JOUR 14/12 (14 h) : PUBLICATION VIA BUFFER (remplace Zernio pour TRAME)
+- TRAME est publiée par **Buffer** (plan gratuit, org 6afa0ec6b734c24f5af94d04), plus par Zernio. Les comptes Zernio TRAME sont déconnectés.
+- Canaux Buffer : TikTok `trame_offfiel` = 6b1fcc15ce80d47a49ade756 ; YouTube TRAME = 6b1fe5d4ce80d47a49af3608 (peut encore s'afficher « RUSH | Reportages & Immersions » dans Buffer, ancien nom). Ne jamais utiliser le canal PIV (6afa0f34ece6dfde5fd78fb8).
+- Méthode : upload_asset (URL raw GitHub de la branche publish) puis create_post customScheduled, schedulingType automatic, isAiGenerated true ; YouTube = Short, catégorie 27, public, madeForKids false.
+- Limite du plan gratuit : 10 posts programmés par chaîne, donc ne programmer que la vidéo du jour.
+- Vidéo Netflix du 14/12 reprogrammée sur Buffer : TikTok 18:00, YouTube 18:10 (post Buffer TikTok 6b1fe89f6e60705da4119436, YouTube 6b1fe8ab8c53657068300d50). Anciens posts Zernio annulés/supprimés.
+- La tâche planifiée trig_01VCzwhdXYWwwZNDhD9u5MBb a été mise à jour : sa consigne Buffer prime sur le RUNBOOK (qui parle encore de Zernio).
+- Bios, avatar et bannière mis à jour par Mathieu le 14/12 (TikTok : « Des histoires bien réelles. Business, échecs, coups de génie. »).
