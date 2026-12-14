@@ -29,8 +29,8 @@
    ]
   },
   {
-   "spoken": "Face à eux, John Antioco, le patron. Il écoute, puis refuse net !",
-   "display": "Face à eux, John Antioco, le patron. Il écoute, puis refuse net.",
+   "spoken": "Face à eux, John Antioco, le patron. Il écoute, puis refuse net ! D'après Marc Randolph, cofondateur de Netflix, il juge l'engouement pour Internet complètement exagéré.",
+   "display": "Face à eux, John Antioco, le patron. Il écoute, puis refuse net. D'après Marc Randolph, cofondateur de Netflix, il juge l'engouement pour Internet complètement exagéré.",
    "stats": []
   },
   {
@@ -114,7 +114,7 @@
   "#histoire"
  ],
  "yt_title": "Netflix voulait se vendre à Blockbuster pour 50 millions",
- "status": "publie-test",
+ "status": "publie",
  "midjourney": {
   "theme": "red #E50914",
   "prompts": [
