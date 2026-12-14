@@ -30,7 +30,14 @@ def IMG(k):
         p=ROOT/f"histoires/{SLUG}/images/{k}.{e}"
         if p.exists(): return p
     raise FileNotFoundError(f"image {k} manquante pour {SLUG}")
-ENDIMG=end_screen.make(IMG(len(SC['scenes'])),SC.get("accent","#EE491D")); ENDIMG.alpha_composite(LOGO,(80,150))
+# Mise en page réduite depuis le centre (zone sûre TikTok/Shorts) : tout ce qui est texte/logo/chiffres est dessiné sur un calque puis réduit de SAFE autour du centre.
+SAFE=float(os.environ.get("SAFE_SCALE","0.82"))
+def shrink(ov):
+    if SAFE>=1: return ov
+    w,h=int(W*SAFE),int(H*SAFE); out=Image.new("RGBA",(W,H),(0,0,0,0)); out.paste(ov.resize((w,h),Image.BILINEAR),((W-w)//2,(H-h)//2)); return out
+_ebg,_eov=end_screen.make(IMG(len(SC['scenes'])),SC.get("accent","#EE491D"),parts=True); _eov.alpha_composite(LOGO,(80,150))
+ENDIMG=_ebg.copy(); ENDIMG.alpha_composite(shrink(_eov))
+LOGO_OV=Image.new("RGBA",(W,H),(0,0,0,0)); LOGO_OV.alpha_composite(LOGO,(80,150)); LOGO_OV=shrink(LOGO_OV)
 FONT=str(ROOT/"assets/fonts/Montserrat.ttf")
 _fc={}
 def mont(sz,w=800):
@@ -151,7 +158,7 @@ def render(path,start=0,end=None,fps=FPS):
     n0=int(start*fps); n1=int((end if end else NARR+ENDD)*fps)
     cmd=["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(fps),"-i","-"]
     if end is None:
-        cmd+=["-i",str(BUILD/"narration.wav"),"-af","apad,loudnorm=I=-16:TP=-1.5","-t",f"{NARR+ENDD:.2f}"]
+        cmd+=["-i",str(BUILD/"narration.wav"),"-af",os.environ.get("VOICE_EQ","highpass=f=90,equalizer=f=220:t=q:w=1.2:g=-4,equalizer=f=3500:t=q:w=1.0:g=4,equalizer=f=7500:t=q:w=1.0:g=2.5,aresample=48000")+",apad,loudnorm=I=-16:TP=-1.5","-ar","48000","-t",f"{NARR+ENDD:.2f}"]
     cmd+=["-c:v","libx264","-preset","veryfast","-crf","23","-pix_fmt","yuv420p"]
     if end is None: cmd+=["-c:a","aac","-b:a","160k"]
     cmd+=["-movflags","+faststart",path]
@@ -159,7 +166,7 @@ def render(path,start=0,end=None,fps=FPS):
     for n in range(n0,n1):
         t=n/fps
         if t>=NARR:
-            a=min(1,(t-NARR)/0.4); last=scene_frame(N-1,1.0).convert("RGBA"); last.alpha_composite(gradimg); last.alpha_composite(LOGO,(80,150))
+            a=min(1,(t-NARR)/0.4); last=scene_frame(N-1,1.0).convert("RGBA"); last.alpha_composite(gradimg); last.alpha_composite(LOGO_OV)
             fr=Image.blend(last,ENDIMG,a); p.stdin.write(fr.convert("RGB").tobytes()); continue
         k=max(i for i in range(N) if bounds[i]<=t+1e-9)
         dur=bounds[k+1]-bounds[k]
@@ -168,7 +175,7 @@ def render(path,start=0,end=None,fps=FPS):
             a=(t-(bounds[k+1]-XF))/XF
             nx=scene_frame(k+1,0)
             fr=Image.blend(fr,nx,a)
-        fr=fr.convert("RGBA"); fr.alpha_composite(gradimg)
+        fr=fr.convert("RGBA"); fr.alpha_composite(gradimg); bg=fr; fr=Image.new("RGBA",(W,H),(0,0,0,0))
         # stats
         for s0,s1,lay in stats:
             if s0<=t<s1:
@@ -188,6 +195,7 @@ def render(path,start=0,end=None,fps=FPS):
                 break
         fr.alpha_composite(LOGO,(80,150))
         # progress bar
+        bg.alpha_composite(shrink(fr)); fr=bg
         d=ImageDraw.Draw(fr); d.rectangle((0,1896,W,1906),fill=(244,232,208,60)); d.rectangle((0,1896,int(W*t/TOTAL),1906),fill=ORANGE+(255,))
         p.stdin.write(fr.convert("RGB").tobytes())
     p.stdin.close(); p.wait()

@@ -43,3 +43,7 @@ Heure Europe/Paris, TikTok ; YouTube = +10 min. Une heure différente selon le j
 
 Si l'heure du jour est déjà passée au moment de programmer, publier au prochain créneau libre du jour (min. 15 min plus tard). Ne jamais programmer dans le passé.
 Après 14 jours de vidéos Trame : relancer `analytics_get_best_time_to_post` sur tiktok trame_fr et youtube trame_fr (comptes Zernio), puis remplacer cette table par les créneaux qui marchent vraiment pour Trame, en gardant un jour d'exploration par semaine.
+
+## Mise à jour du 14/12/2026 (soir) : zone sûre + voix
+- `build_video.py` : logo, chiffres, sous-titres et écran de fin sont dessinés sur un calque réduit à 82 % depuis le centre (`SAFE_SCALE`, défaut 0.82) pour ne plus être coupés par l'interface TikTok / Shorts. Ne pas revenir à 1.0.
+- Voix : égaliseur appliqué au montage (`VOICE_EQ` : coupe des graves sous 90 Hz, -4 dB vers 220 Hz, +4 dB vers 3,5 kHz, +2,5 dB vers 7,5 kHz), sortie audio 48 kHz.
