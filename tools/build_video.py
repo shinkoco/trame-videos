@@ -26,8 +26,9 @@ _lg=Image.open(ROOT/"assets/logo_blanc.png").convert("RGBA"); LOGO=_lg.resize((2
 sys.path.insert(0,str(ROOT/"tools")); import end_screen, stat_anim
 STAT_STYLE=os.environ.get('STAT_STYLE','auto')
 def IMG(k):
-    for e in ("png","jpg","jpeg","PNG","JPG","JPEG","webp"):
-        p=ROOT/f"histoires/{SLUG}/images/{k}.{e}"
+    for d in ("images",""):   # sous-dossier images/ OU racine du dossier de l'histoire
+      for e in ("png","jpg","jpeg","PNG","JPG","JPEG","webp"):
+        p=ROOT/f"histoires/{SLUG}/{d}/{k}.{e}" if d else ROOT/f"histoires/{SLUG}/{k}.{e}"
         if p.exists(): return p
     raise FileNotFoundError(f"image {k} manquante pour {SLUG}")
 # Mise en page réduite depuis le centre (zone sûre TikTok/Shorts) : tout ce qui est texte/logo/chiffres est dessiné sur un calque puis réduit de SAFE autour du centre.
