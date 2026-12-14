@@ -158,7 +158,7 @@ def render(path,start=0,end=None,fps=FPS):
     n0=int(start*fps); n1=int((end if end else NARR+ENDD)*fps)
     cmd=["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(fps),"-i","-"]
     if end is None:
-        cmd+=["-i",str(BUILD/"narration.wav"),"-af",os.environ.get("VOICE_EQ","highpass=f=90,equalizer=f=220:t=q:w=1.2:g=-4,equalizer=f=3500:t=q:w=1.0:g=4,equalizer=f=7500:t=q:w=1.0:g=2.5,aresample=48000")+",apad,loudnorm=I=-16:TP=-1.5","-ar","48000","-t",f"{NARR+ENDD:.2f}"]
+        cmd+=["-i",str(BUILD/"narration.wav"),"-af",os.environ.get("VOICE_EQ","highpass=f=90,equalizer=f=220:t=q:w=1.2:g=-4,equalizer=f=3500:t=q:w=1.0:g=4,equalizer=f=7500:t=q:w=1.0:g=2.5,aresample=48000")+",apad,loudnorm=I=-16:TP=-1.5","-ar","48000","-ac","2","-t",f"{NARR+ENDD:.2f}"]
     cmd+=["-c:v","libx264","-preset","veryfast","-crf","23","-pix_fmt","yuv420p"]
     if end is None: cmd+=["-c:a","aac","-b:a","160k"]
     cmd+=["-movflags","+faststart",path]

@@ -46,4 +46,4 @@ Après 14 jours de vidéos Trame : relancer `analytics_get_best_time_to_post` su
 
 ## Mise à jour du 14/12/2026 (soir) : zone sûre + voix
 - `build_video.py` : logo, chiffres, sous-titres et écran de fin sont dessinés sur un calque réduit à 82 % depuis le centre (`SAFE_SCALE`, défaut 0.82) pour ne plus être coupés par l'interface TikTok / Shorts. Ne pas revenir à 1.0.
-- Voix : égaliseur appliqué au montage (`VOICE_EQ` : coupe des graves sous 90 Hz, -4 dB vers 220 Hz, +4 dB vers 3,5 kHz, +2,5 dB vers 7,5 kHz), sortie audio 48 kHz.
+- Voix : égaliseur appliqué au montage (`VOICE_EQ` : coupe des graves sous 90 Hz, -4 dB vers 220 Hz, +4 dB vers 3,5 kHz, +2,5 dB vers 7,5 kHz), sortie audio 48 kHz stéréo (avant : 96 kHz mono créé par loudnorm, mal recompressé par TikTok = voix « synthétique »).
