@@ -79,7 +79,7 @@ Titres YouTube : voir `yt_title` dans chaque `script.json`. Mathieu peut ajouter
 
 ## 9. À FAIRE / points d'attention
 1. **URGENT : plus aucune histoire n'a d'images à part Netflix.** Sans images pour Kodak (ou la suivante dans l'ordre), la tâche de demain 08:17 répondra « pas d'images, rien à publier ». Mathieu doit déposer les images 1 à 8 d'au moins une histoire avant 08:17 pour avoir une vidéo chaque jour.
-2. **Écart à corriger** : le texte de la tâche planifiée programme encore TikTok à 18:00 et YouTube à 18:10, alors que le RUNBOOK prévoit les heures tournantes du tableau (lundi 11:00, jeudi 20:00, etc.). Aujourd'hui l'heure appliquée est 18:00. Proposé à Mathieu d'aligner le texte de la tâche sur le RUNBOOK (je n'ai rien changé sans son accord).
+2. **Heures alignées (14/12 midi)** : le texte de la tâche planifiée suit maintenant le tableau des heures du RUNBOOK (TikTok à l'heure du jour de la semaine, YouTube +10 min ; si l'heure est passée, prochain créneau libre d'au moins 15 min). Aujourd'hui lundi, la vidéo reste à 18:00 car 11:00 était déjà passé.
 3. Demain : regarder comment la 1re vidéo a démarré (vues, rétention).
 4. Après 14 jours : analyse des chiffres (heures, accroches v2 contre Netflix/Quibi), nouvelle table d'heures.
 5. Tester la génération complète de la voix sur d'autres histoires dès que des images existent (temps ~ 15 min, jamais testé que sur Netflix).
