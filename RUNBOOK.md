@@ -47,3 +47,6 @@ Après 14 jours de vidéos Trame : relancer `analytics_get_best_time_to_post` su
 ## Mise à jour du 14/12/2026 (soir) : zone sûre + voix
 - `build_video.py` : logo, chiffres, sous-titres et écran de fin sont dessinés sur un calque réduit à 82 % depuis le centre (`SAFE_SCALE`, défaut 0.82) pour ne plus être coupés par l'interface TikTok / Shorts. Ne pas revenir à 1.0.
 - Voix : égaliseur appliqué au montage (`VOICE_EQ` : coupe des graves sous 90 Hz, -4 dB vers 220 Hz, +4 dB vers 3,5 kHz, +2,5 dB vers 7,5 kHz), sortie audio 48 kHz stéréo (avant : 96 kHz mono créé par loudnorm, mal recompressé par TikTok = voix « synthétique »).
+
+## Mémoire de la voix (15/12/2026)
+`gen_voice.py` charge maintenant Qwen3-TTS en **bfloat16** par défaut (pic ≈ 4 Go au lieu de ≈ 6 Go : le float32 faisait tuer le processus sur 8 Go). Plus rapide (≈ 8 min). Toutes les phrases restent vérifiées par whisper (≥ 0,93). `TTS_DTYPE=fp32` pour revenir à l'ancien chargement. Lancer avec `setsid nohup`, pas en premier plan.

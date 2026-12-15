@@ -31,7 +31,7 @@ for i, sc in enumerate(S["scenes"]):
         chunks.append((i, " ".join(sents[j:j + 2])))
 print(len(chunks), "blocs", flush=True)
 
-model = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-0.6B-Base", device_map="cpu", dtype=torch.float32)
+model = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-0.6B-Base", device_map="cpu", dtype=(torch.float32 if __import__("os").environ.get("TTS_DTYPE")=="fp32" else torch.bfloat16))
 wh = WhisperModel("small", compute_type="int8")
 t0 = time.time(); takes = []
 for k, (si, txt) in enumerate(chunks):
